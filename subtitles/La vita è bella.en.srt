@@ -1,0 +1,1488 @@
+{1}{1}29.970
+{1094}{1169}{Y:i}This is a simple story...
+{1175}{1251}{Y:i}but not an easy one to tell.
+{1258}{1314}{Y:i}Like a fable, there is sorrow...
+{1320}{1479}{Y:i}and, like a fable, |it is full of wonder and happiness.
+{1604}{1685}I sing what I see. Nothing gets by me.
+{1691}{1741}"Here I am," said I to chaos.
+{1749}{1804}"I am your slave!"|And he answers: "Good."
+{1819}{1858}"For what?" said I.
+{1866}{1999}Liberated! I now leave behind my chains.|For what good is a caress when bliss...
+{2001}{2054}...is what I have come to find and possess?
+{2075}{2120}I stand here before the world.
+{2125}{2199}The brakes are gone,|the trains will soon be gone.
+{2202}{2300}And I can resist no more.|Sweet Bacchus, take me away!
+{2331}{2401}The brakes are gone!|The brakes are gone!
+{2402}{2451}You said that already.
+{2462}{2504}No, I mean: the brakes are really gone!
+{2519}{2544}Oh boy!
+{2545}{2586}Have you taken this clutch with a hand?
+{2587}{2606}Brake!
+{2639}{2647}It doesn't work!
+{2649}{2704}Weren't you reciting a poem?
+{2704}{2734}Turn the wheels!
+{2816}{2864}Brake!
+{2869}{3014}We're going to die!|The woods!
+{3089}{3107}Ok, turn right!
+{3132}{3239}Do it now! Straight, straight!
+{3350}{3413}The king is coming!
+{3431}{3509}There he is!
+{3531}{3606}There is a whole bunch of people |in the middle of the road!
+{3634}{3759}We have no brakes! Everybody get back!| Get back, get back! Everybody back!
+{3759}{3847}Back!|Our brakes are completely gone! Get back!
+{3898}{3966}We can't stop the car!|Get back! Back!
+{4580}{4636}Why don't you go for a walk? All right?
+{4643}{4706}Otherwise,|we won't get there until tomorrow.
+{4713}{4765}I found the screw from before.|Do you want it?
+{4766}{4825}Oh yes, thank you.|Give it to me please.
+{4826}{4856}Good. Now what do you need?
+{4863}{4915}Nothing. I don't need a thing. |You can leave.
+{4918}{4956}Come on, talk to me.|What do you need?
+{4957}{5009}I need ten minutes alone!
+{5010}{5044}So all right,|I'll leave you alone.
+{5050}{5103}Do you want this spring|from before?
+{5119}{5169}- No.|- You don't want it?
+{5170}{5256}No, I don't want it.|I just want to be alone.
+{5257}{5308}All right.|I'll leave you alone then.
+{5308}{5345}Good.
+{5490}{5520}It's really hot here.
+{5545}{5566}- Ferruccio|- Yes?
+{5567}{5600}Sure you don't want that spring?
+{5603}{5676}No! I want ten minutes alone.
+{5750}{5790}I'm going to go wash my hands.
+{5793}{5805}Good!
+{6046}{6126}Hi, pretty young lady! |How are you today, my dear?
+{6156}{6206}Look at all these beautiful things!
+{6219}{6256}Did your mother do all this?
+{6263}{6294}No, the landlady did.
+{6300}{6369}Well, it's really quite something.|I tell you that.
+{6369}{6500}May I ask you: is this all for sale?|Is it fresh? How much? |How old are you? And where is your mother?
+{6514}{6538}I asked too many questions.
+{6550}{6590}- What's your name?|- Eleonora.
+{6610}{6665}Pleased to meet you.|I'm Prince Guido.
+{6679}{6770}- A prince? Come on!|- Of course, I am a Prince. What do you mean?
+{6785}{6900}This area around here and this land,|it all belongs to my principate.
+{6929}{6991}I'll call this place Addis Ababa.
+{7007}{7076}I'll change everything|Out with the cows, in with the camels.
+{7087}{7135}No more chickens, just ostriches.
+{7159}{7198}Ostriches and camels?
+{7220}{7267}And even a few hippopotamus, Eleonora
+{7269}{7349}I have to get going.|I have an appointment with the princess.
+{7353}{7384}With who?
+{7384}{7402}And you...
+{7561}{7619}Buongiorno, Principessa!
+{7637}{7720}How frightening.|I almost killed myself. Are you all right?
+{7732}{7769}Marvellous: never been better.
+{7786}{7831}Do you always leave|the house like that?
+{7840}{7906}I was trying to burn a wasps nest,|but they stang me on the leg.
+{7937}{7999}You've been stung by a wasp? |Please, allow me.
+{8066}{8085}Hold still, Princess.
+{8117}{8145}Wasps' poison...
+{8146}{8179}...is dangerous.
+{8209}{8245}Could take about half an hour!
+{8264}{8345}-I'll be fine, thanks, thanks.|-Are you sure?
+{8408}{8461}- Did you get stung any place else?|- No, thanks.
+{8477}{8541}What a wonderful place this is!|It's completely magical!
+{8553}{8664}Birds fly all around, ladies fall from the sky.|I want to move here tomorow!
+{8674}{8771}It's all his! He's going to bring camels!|He say it's his principate!
+{8799}{8815}Exactly.
+{8831}{8913}Prince Guido at your service,| any time, my dear Princess.
+{8950}{8970}I'll be right there!
+{9006}{9029}Until we meet again.
+{9066}{9131}- How can I possibly thank you?|- There's no need.
+{9164}{9216}However, if you insist|on thanking me...
+{9225}{9331}I could you some eggs to make a nice omelette|for my squire, for supper tonight.
+{9351}{9400}Please, whatever you want.|It's all yours.
+{9423}{9446}Thank you very much!
+{9461}{9562}I'll take two... six.|Thanks! It'll make a beautiful omelette.
+{9575}{9684}And now I must leave!|I thank you again, my beautiful Princess.
+{9700}{9744}Arrivederci.
+{9784}{9903}Here I come, my squire!|Are you ready? It's eggs for us tonight.
+{10012}{10127}And remember Eleonora:|ostriches and camels everywhere!
+{10219}{10314}- So, where is this house?|- Turn left. We're almost there.
+{10351}{10397}Will your uncle be staying with us?
+{10399}{10510}No, are you kidding? He lived in the hotel |for over 30 years. He's the head maitre.
+{10512}{10594}He just keep the house to storage stuff |he can't fit any place else.
+{10596}{10649}Slow down: this is the place!
+{10655}{10716}That's Robin Hood,|my uncle's horse.
+{10722}{10794}That's my uncle's buggy,|that's my uncle's house.
+{10794}{10876}And inside is my uncle.
+{10876}{10906}Ok, let's go.
+{10906}{10960}We are here uncle Lio!
+{10960}{11031}It's really late: |I hope it's not too much an inconvenience
+{11031}{11094}I'm sorry we are late but |the car broke d--
+{11095}{11169}- Let's go! Let's go!|- Hey!  - Get Away!
+{11229}{11272}Uncle Lio! Uncle Lio!
+{11294}{11332}What happened? Are you ok?
+{11348}{11422}Here: let me help you out.|Are you alright?
+{11431}{11471}Barbarians.
+{11479}{11544}- Who were those guys?|- Just barbarians.
+{11546}{11632}- Why didn't you yell for help?|- Silence is the most powerful cry.
+{11632}{11698}Anyway, I am alright|Is this your poet friend?
+{11700}{11790}Yes, my name is Ferruccio.|I'm also an upholsterer.
+{11794}{11880}Yes, very good.|Well, you'll have to make deal here.
+{11902}{11968}It's an old storehouse|full of odds and ends.
+{11978}{12077}Collecting is an old passion of mine...|an odd and end in itself!
+{12077}{12125}Madonna! What's all this stuff for?
+{12131}{12259}But you can stay as long as you want.|It's hard being a waiter, these days, believe me.
+{12262}{12338}Here's the bed.|Legend has it Garibaldi once slept in it.
+{12340}{12423}Nothing is more necessary|than the unnecessary.
+{12423}{12445}Ah, barbarians.
+{12450}{12556}The town hall is on Via Sestani,|you should probably go there in the morning.
+{12581}{12675}The bathroom is that way, equipped|with the appropriate invention of Monsieur Bidet.
+{12675}{12816}There are a few books here, among which is| "The Life of Petrarch" written by Lorenzo Paolino.
+{12816}{12856}The kitchen is over there.
+{12862}{12956}There is a velocipede, also known as a bike.|You need to put air in the tires.
+{12956}{13081}It's very late: I have to get back to the hotel.|There's one key: don't lose it. It's over by the door.
+{13094}{13162}It's a pleasure to see you.
+{13187}{13244}I'm coming, Robin Hood!
+{13337}{13400}What an uncle!
+{13445}{13519}Look at this! Look over there!|Look at that building!
+{13519}{13594}Ferruccio! Didn't I tell you? |We're in a city here.
+{13625}{13688}We can do whatever you want.|We're completely free.
+{13688}{13737}If you want to do something,|you just do it.
+{13745}{13800}If you want to yell,|you just go ahead and yell!
+{13800}{13855}And no one's gonna stop you for that.
+{13882}{13971}Stop, stop, stop! Ferruccio!|What are you doing, have you gone crazy?
+{13980}{14056}We are in the middle of a city.|You can't behave like you do in the country.
+{14055}{14101}- Come on!|- What did I do?
+{14099}{14140}"What did I do"? |What do you mean "what did I do"?
+{14141}{14185}They're gonna lock you up in a minute!
+{14195}{14261}- I can't believe you.|- Mary! The key!
+{14275}{14339}- Hey! Look out!|- I'm sorry|- That's ok.
+{14360}{14414}You see? If you yell people throw things!
+{14446}{14545}You understand? If you stopped thinking|about poetry so much...
+{14556}{14662}you'd make your father a very happy man|and you'd make more money than him.
+{14673}{14711}I've been trying to tell him that for months.
+{14722}{14779}You have to settle down somedays Ferruccio!
+{14815}{14884}- What a nice hat.|- It looks good.
+{14890}{14962}- How does it look?|- Fine, but this one it's mine.
+{14974}{15026}So, when do you want me to start working?
+{15038}{15091}You're already late.|Where were you?
+{15103}{15184}Take that armchair and take it|over to the workshop, alright?
+{15195}{15317}- You mean that?|- Yes, I mean that one, and be |careful with it: it's valuable!
+{15327}{15409}Fine. I'm going to the town hall.|I'll probably see you later.
+{15414}{15486}Have a good day then,|and behave yourselves...
+{15495}{15559}because these are hard times,|my friend.
+{15578}{15611}Very hard times!
+{15627}{15671}- They are bad?|- Very bad.
+{15696}{15769}Tell me, what would your|political views be?
+{15779}{15861}Benito! Adolph!|Settle down!
+{15896}{15947}You were saying?
+{15969}{16075}Nothing, I said how...|how are things going?
+{16094}{16125}So everything's fine.
+{16135}{16204}I said be careful with that piece!|You'll break the legs!
+{16205}{16269}Can't you follow somebody's instructions?
+{16269}{16334}- Arrivederci.|- Good-bye!
+{16431}{16580}Bam! He pulled it off.|He finally got my my hat. |I'll go through him though.
+{16601}{16658}Benito, I'll give you a slap!
+{16723}{16755}I am new here and...
+{16760}{16857}I understand there is a whole procedure |I have to go through to open a bookstore.
+{16869}{16898}- How long does it takes?|- Years.
+{16930}{16990}Then we'd better|open a file so we can begin.
+{17000}{17079}First you apply, and the boss of the|department has to give his approval.
+{17100}{17152}You mean... Oh, oh my God!
+{17182}{17300}I almost scrambled all my eggs.|I've had them in there since yesterday.
+{17318}{17390}Thank goodness they didn't break.|Anyway, take a note.
+{17404}{17478}"The following person Guido Orefice hereby apply..."
+{17478}{17528}He won't be able to sign it right now!
+{17540}{17566}Wait! Wait! Here he comes!
+{17584}{17626}What's going on up here?
+{17634}{17697}I need your signature, because|I want to open a bookstore.
+{17716}{17798}- Did you talk to him?|- Mr. Rodolfo, I told him, but he's insistent.
+{17814}{17866}- It would really help me out a lot.|- No, I can't.
+{17876}{17939}My substitute will be here|in an hour. Ask him.
+{17948}{18065}- Mr. Rodolfo, all I need is a signature.|- This office closes at one o'clock. Good day!
+{18098}{18181}- But it's ten to one.|- File a complaint.
+{18248}{18302}Boy, what a nasty man.
+{18315}{18400}All I wanted was for him to put his |name on a piece of paper, that's not much.
+{18425}{18536}Now I have to wait for the next guy, who's gonna|to be here in an hour or two, if I'm lucky.
+{18545}{18614}I'm gonna file a complaint.|Write this down, "My name is..."
+{18726}{18770}What a wallop!
+{18856}{18957}Oh my goodness, are you alright?|Let me help you.
+{18965}{19019}Are you hurt? It was an accident. I'm sorry.
+{19025}{19063}Don't touch me! Leave me alone!
+{19075}{19178}As for your bookstore, as long as |I have to say, it'll never open!
+{19205}{19250}No, the eggs!
+{19326}{19431}Why you little...|Come back here... I'll kill you!
+{19446}{19529}- Hey, what are you doing? That's my bycicle!|- Stop it!
+{19560}{19595}I'll bring it back!
+{19655}{19720}Move , move! Out of the way!
+{19720}{19762}Look out, look out!
+{19911}{20015}Buongiorno, Principessa.
+{20021}{20113}I wonder if we'll ever bump|into each other while standing up.
+{20119}{20198}Please excuse me now,|but I've to run.
+{20204}{20336}Arrivederci, Princess!|Until next time.
+{20727}{20780}- Broiler.|- Chicken.
+{20798}{20912}Broilers are served whole, turned over|with the breast down on the plate. Perfect.
+{20924}{20970}"Do you mind carving it for me, please?"
+{20979}{21060}First I hold the blade under the wing|then I tear off the leg.
+{21076}{21133}And then I cut all around the ribcage.
+{21135}{21188}Up goes a thigh, then the breast and...
+{21199}{21271}- Lobster.|- Piece of cake, Uncle Lio.
+{21280}{21345}For the lobster, ok... for the lobster...
+{21354}{21404}You cut into the breast, tear off its legs.
+{21421}{21480}Then you take the wing... and...
+{21496}{21578}Lobster is a crustacean.|The lobster is a crustacean.
+{21596}{21682}Off goes the legs...|the crust... of the crustacean.
+{21709}{21842}Off goes... the antennae, which|we don't need, of course, not do.
+{21862}{21931}Off go the antennae,|off goes... the lobster.
+{21948}{21989}At this point, nothing remains
+{22000}{22084}We're out of lobster, right now|but we do have some wonderful chicken.
+{22137}{22235}- I don't remember lobsters.|- It's always served fresh out of the kitchen.
+{22243}{22306}There's no need to debone|or even to touch it!
+{22317}{22409}That's too easy. That's whyI didn't remember.|I kind of skip over the easy.
+{22424}{22453}What's after that?
+{22458}{22500}Stand tall, firm and straight.
+{22500}{22540}"Come here."|"Yes!"
+{22570}{22660}Return. Wait over here.|"Waiter!" "Yes."
+{22701}{22767}Return to position.|"Waiter!" "Yes."
+{22777}{22854}Return to the place.|"Waiter!" "Yes."
+{22862}{22906}Return to place.
+{22906}{22981}Why are they always calling me, Uncle Lio?|There must be other waiters, true?
+{23001}{23121}Ok, moving on. Next is bowing.|That's a skill I've been practicing.
+{23120}{23184}So here I go.
+{23230}{23356}You bend down like this, at a 45 degree|angle, like a bottle of champagne.
+{23365}{23423}You can even go lower if you want.
+{23434}{23589}80, 90 degrees. I imagine I can go|180 degrees if I thought about it.
+{23610}{23671}How long I am supposed to go?
+{23684}{23751}Think of a sunflowers.|They bow to the sun.
+{23762}{23822}But if you see them so low|they can't straighten up...
+{23835}{23882}that means then they're dead!
+{23894}{23955}You're serving, but|you're not their servant.
+{23964}{24105}Serving is an art practiced|by the supreme being himself.
+{24120}{24212}God serves men,|but He's not a servant to men.
+{24217}{24335}- There wasn't a button.|- The button doesn't go there, don't be stupid.
+{24354}{24411}I have to give the car back to my dad.|He's counting on it.
+{24417}{24475}No problem: return it|in a month or so.
+{24481}{24600}No, I've got to get it back soon.|You know why?
+{24606}{24696}Why?
+{24794}{24869}Ferruccio! Ferruccio!
+{24870}{24951}- What? What is it?|- What are you doing? Were you sleeping?
+{24957}{25025}Of course I was.
+{25031}{25137}You asked me a question a minute ago, you turned|your head, you went right to sleep.
+{25137}{25188}- How did you do that?|- Schopenhauer.
+{25194}{25244}Schopenhauer?
+{25250}{25355}Schopenhauer says that with willpower,|you can do anything.
+{25361}{25415}"I am what I want to be."
+{25421}{25513}And now I want to be someone who's sleeping|so I said over and over.
+{25520}{25631}"Go to sleep, go to sleep"|and you know what? It works.
+{25631}{25685}Amazing. And so simple.
+{25691}{25875}I'll try.|"Go to sleep, go to sleep, go to sleep..."
+{25876}{25968}Don't move your hands.|Come on! You're not some kind of juggler.
+{25969}{26074}Takes concentration.|It's serious, and it must take time.
+{26085}{26131}We'll talk about it tomorrow.
+{26141}{26244}Tomorrow...
+{26274}{26350}You will wake up... you will wake up.
+{26363}{26409}Wake up... wake up.
+{26426}{26479}You will wake up... wake up.
+{26480}{26501}What you think you are doing?
+{26506}{26591}- Exceptional power!|- What are you saying?
+{26593}{26723}Schopenhauer: I proved this theory.|You were just sleeping and I said to you "Wake up."
+{26730}{26809}And then, you woke up.| I mean, this is incredible, this theory.
+{26809}{26875}- How does this thing work?|- Obviously, the more you yell in my ear...
+{26881}{26963}...the more likely I am to wake up.
+{26969}{27087}- You mean I should yell quietly?|- You shouldn't be yelling at me at all!
+{27089}{27139}I'm sorry.
+{27180}{27288}It's not to be spoken, just think it.
+{27402}{27450}Slow down!|Why are you running?
+{27450}{27519}- I told you I'm late!|- I heard that.
+{27526}{27564}Mary, the key!
+{27611}{27650}Sorry!
+{27651}{27709}Every morning,|she's throwing that key.
+{27721}{27759}Look, it's her!
+{27765}{27850}Is that teacher I was telling you about|Boy, is she pretty.
+{27875}{27924}Come on, we'll go and say hi.
+{27953}{28013}- Look out! Stand still!|- What's wrong?
+{28015}{28080}- Hold still!|- Why?|- Don't move, Ferruccio!
+{28090}{28142}- The guy in the car.You see him?|- Yeah.
+{28152}{28211}He's that jerk, the one the eggs fell on.
+{28218}{28248}He'll kill me if he sees me.
+{28256}{28326}- What's he doing?|- Nothing he's standing and talking. That's all.
+{28348}{28386}- What's he saying?|- How do I know?
+{28395}{28481}- That's not good enough. What's he doing now?|- I think he's leaving.
+{28502}{28605}Look! He's got a car just like mine!|There he goes!
+{28630}{28695}- Hold still!|- That's such a nice car!
+{28704}{28735}Don't move!
+{28741}{28834}A little longer... a little longer...
+{28878}{28936}Buon giorno, Principessa!
+{29001}{29071}You again.|You're always surprising me.
+{29101}{29181}This is the princess|who fell from the sky into my arms.
+{29191}{29287}Is he the one who sucked wasp|poison out of your leg that time.
+{29309}{29409}Yes. You have this amusing habit|of happing out of nowhere.
+{29418}{29461}Well, I could change it. We can meet...
+{29469}{29570}- ...tonight around 8:00, if you want?|- No, it's better like this.
+{29582}{29645}We'll better get going.|We're late for our class.
+{29696}{29755}Maybe we'll meet|by chance again.
+{29762}{29840}- Arrivederci!|- Farewell, Princess, farewell!
+{29865}{29931}Did you see her?|She's so pretty.
+{29949}{30001}She said she likes|when I suddenly appear.
+{30238}{30291}No! You couldn't have...
+{30294}{30394}Yes! The answer is "darkness."
+{30432}{30474}You're a genius!
+{30482}{30569}"The more there is of it, the more|difficulty you have seeing it ."
+{30576}{30615}The solution is "darkness".
+{30616}{30686}Marvelous work.|Did you make it up yourself, doc?
+{30688}{30784}No, but you solved the damn|thing in just five minutes.
+{30791}{30877}It took me eight days.|"Darkness"!
+{30888}{30986}Here you go! Salmon, salad|and a glass of white wine.
+{30996}{31051}Wait a minute. Here's|another one for you, Guido.
+{31052}{31125}Please, if you allow me, it's my turn.
+{31125}{31206}My dad told me this|when I was a small boy.
+{31211}{31315}"The dwarves and Snow White|sit down for a bite.
+{31330}{31470}How fast can you guess|what she serves her guests next?"
+{31529}{31594}That's pretty sophisticated,|you know?
+{31600}{31676}I want to solve it right now.
+{31681}{31787}- You'd better eat first or it'll get cold.|- I'd rather not, thanks. It's too late to eat.
+{31795}{31885}But doctor: salad, salmon,|white wine. It's very light.
+{31886}{31929}Snow White...
+{31935}{32030}...makes dinner for seven.
+{32044}{32110}- Guido?|- Yes?
+{32114}{32194}- Can we serve?|- But everybody's gone already.
+{32202}{32292}A gentleman is here from the|Ministry in Rome. He wants supper.
+{32295}{32344}The kitchen's closed.
+{32349}{32421}Too bad, he would have|given you a wonderful tip.
+{32424}{32480}The kitchen is now open.
+{32490}{32580}Come right in, please.
+{32631}{32716}- Good evening!|- Thank you.
+{32810}{32916}Doctor, you don't plan on eating this evening?
+{32960}{33016}"The dwarves and Snow White..."
+{33025}{33065}Good evening.
+{33071}{33186}I am aware the kitchen is closed.|Maybe a cold dish, whatever you can find.
+{33197}{33259}Well everything's delicious here.|Take your pick.
+{33281}{33330}- What do you have that's light?|- Well, let's see.
+{33353}{33443} I have a steak, a big, heavy slab|of meat swimming in fat..
+{33457}{33529}served with some greasy breaded|liver and a side kidneys pot.
+{33544}{33601}- Or maybe fish.|- Fish. Fish.
+{33610}{33674}Very well, we have some nice fatty turbot...
+{33704}{33815}...or some cod marinated in Grand Marnier|and stuffed with blood sausage.
+{33843}{33866}Or fresh salmon, or...
+{33885}{33946}Salmon will be good, thank you.
+{33947}{34035}- With that comes...|- And a side dish, too?
+{34050}{34144}Let me tell you.|There is a mushroom very, very fried...
+{34157}{34247}or buttered potatoes blazed and served|with butter cream dipping sauce...
+{34259}{34280}or perhaps...
+{34289}{34415}Do you have a small, light salad?|With vinaigrette dressing? If not, nothing.
+{34430}{34530}A small salad for you? What a pity.|Because the very, very fried mushrooms...
+{34545}{34634}were out of this world.|So, a light salad...
+{34644}{34710}a lean salmon|and a glass of white wine.
+{34713}{34782}Perfetto!|As soon as possible, please.
+{34785}{34825}I'll do my best.
+{35341}{35428}"How fast can you figure what|she'll serve a guests next?"
+{35439}{35488}- Correct?|- Correct.
+{35499}{35580}- "She serves dinner for seven".|- Rest well, Doctor.
+{35591}{35709}Good night, genius.|"Snow White"...
+{35726}{35809}What did he say? Snow White?|Has he been drinking?
+{35829}{35889}It's a riddle.|The answer is "Seven seconds."
+{35890}{36004}- Seven seconds? What it means?|- "Seven seconds" is the solution time.
+{36015}{36054}We have seven dwarves dining...
+{36056}{36167}now if you ask what Snow White is gonna serve|next and how fast she'll be able to serve it...
+{36174}{36231}...the answer of course is "seven seconds".
+{36249}{36328}Doctor Lessing is a good physician,|and quite a serious person.
+{36331}{36389}But he's obsessed with riddles.
+{36390}{36469}I have the feeling he goes home and|loses his sleep trying to solve them.
+{36481}{36623}I see. Excuse me.|Where is the "Francesco Petrarca" school?
+{36650}{36776}Francesco... elementary school? Why?|It's very colose, a friend of mine teaches there.
+{36805}{36886}Perfect. That means|an extra half hour of sleep.
+{36896}{36977}Well I guess that means that you're|going to the school in the morning?
+{36991}{37083}That's right.|I have to be there at 8:30.
+{37258}{37341}All right, children, settle down!|We need your attention, please.
+{37346}{37436}The inspector from Rome|will be arriving any moment.
+{37441}{37501}I want to make|a good impression.
+{37508}{37615}So, listen very quietly|and carefully to what he says.
+{37621}{37751}He'll be telling us some very important things|we need to know about our beautiful country.
+{37756}{37844}Madam principal, madam principal,|the inspector is here.
+{37845}{37911}He's already here?|He's early!
+{37916}{38010}Sit down, Roberto!
+{38101}{38221}On your feet!
+{38302}{38405}Buon giorno, Principessa.
+{38451}{38556}Good morning, Mr. Inspector.|I'm the principal of the school.
+{38562}{38673}Let me introduce you to|some of our teachers.
+{38708}{38793}Fine.
+{38818}{38932}Beggining here?|Well, which... what...
+{38934}{39022}How many years is it now, that|you've taught in this school district?
+{39029}{39115}Sixteen years.
+{39137}{39221}Are you up to date|with the program..
+{39227}{39287}approved by the school|Ministry, this year?
+{39294}{39381}Yes.
+{39394}{39519}Did you read the bulletin I sent to this|school regarding childhood hygiene?
+{39524}{39625}Of course.
+{39649}{39729}- Are you free this week-end?|- What?
+{39730}{39882}Well, Sunday, really... is Mary,|St. Mary celebration, are you free?
+{39895}{39935}I have theather tickets.
+{39996}{40091}- For what show?|- Offenbach.
+{40105}{40164}Offenbach is playing.
+{40241}{40324}Fine. Very good, beautiful.
+{40330}{40414}Well, thanks very much and |good-bye. I just have to...
+{40420}{40460}Mr. Inspector...
+{40468}{40533}The good inspector|has been sent here...
+{40539}{40619}to explain to you about|the proclamation of race...
+{40625}{40724}which has been signed by the most|enlighted Italian scientists.
+{40730}{40822}He will, and we're very honored|having him doing it...
+{40829}{40899}demonstrate to us that our race...
+{40905}{40959}is really superior...
+{40965}{41027}the best of them all.
+{41034}{41133}Sit down.
+{41144}{41219}Go ahead, Inspector.
+{41225}{41302}- I'll explain our race...|- Is superior.
+{41309}{41382}Naturally!
+{41389}{41447}Thanks. So, our race is superior.
+{41454}{41558}In fact, I've just come from|Rome and... right this minute...
+{41564}{41659}to come and tell you, so there won't|be any confusion, my friends...
+{41665}{41751}that our race|is definitely superior.
+{41763}{41907}I was chosen to deliver this message|by racist Italian scientists...
+{41914}{41967}in order to illustrate to you...
+{41974}{42081}how superior race|we really are in this world.
+{42085}{42227}You may be asking yourself|"Why did they pick me?"
+{42229}{42338}I think the answer is obvious...|Wouldn't you say?
+{42376}{42429}Who could you find that would be...
+{42436}{42527}a more handsome specimen?|I am the ultimate example of racial purity.
+{42532}{42604}You're impressed?|Well, of course, you should be.
+{42610}{42676}In front of you stand a man|who's clearly descendent from...
+{42677}{42739}pure Aryan blood, my friends.
+{42740}{42765}Take me.
+{42765}{42839}Let's start with the folks who say:|"What's all the fuss about?"
+{42846}{42924}The ear. Why the ear?|Well, take a look.
+{42933}{42985}Like fine china,|it's perfectly formed.
+{42994}{43069}Above the ear lobe|you find the auricle...
+{43071}{43153}with a little precious pendant|bell which you can wiggle...
+{43156}{43201}with your fingers.
+{43203}{43291}Or you can wiggle the entire ear.|It's movable cartilage.
+{43299}{43372}Find two ears prettier than these|and I'll leave immediately!
+{43374}{43423}Of course, you have|to show them to me.
+{43429}{43484}In France they dream |about ears like these!
+{43485}{43579}Ah! Believe me: |races exist, it's part of life.
+{43585}{43672}But I want to show you something|about our particular race.
+{43675}{43744}And it's really wonderful.|Pay attention.
+{43765}{43835}- He said Inspector?|- Inspector.
+{43836}{43933}- From Rome?|- Yeah, Rome.
+{43947}{44040}The belly button!
+{44065}{44157}Take a look at this belly button!|It's tied so hard...
+{44164}{44229}you can't get it lose,|even with your teeth!
+{44235}{44320}Those racist scientists tried it and |they ended up with lint in their mouth!
+{44325}{44438}This is an Italian belly button, kids|and it's part of our heritage!
+{44447}{44486}Check out this style, folks!
+{44498}{44631}Look at the muscles I have on me:|ceps, biceps, triceps!
+{44632}{44687}The body is beautiful!
+{44692}{44779}And you've got to admire these hips,|they move right and left.
+{44870}{44959}Fantastic!|Look at my legs upright!
+{44974}{44992}Children...
+{45029}{45073}Gentlemen... and ladies...
+{45082}{45109}I must say good-bye now.
+{45111}{45179}Because I have to go.|I have an appointment.
+{45186}{45260} I just remembered and|I really can't be late.
+{45273}{45317}I'll make an Aryan farewell.
+{45319}{45389}But once again before I go:|The belly button!
+{45421}{45550}Goodbye Princess,|I'll see you in Venice.
+{47397}{47500}You see, I can only hear |out of my left ear.
+{48014}{48105}Look at me, Princess.
+{48110}{48212}I know you can do it.
+{48226}{48351}Come on, look down at me, Princess.|I'm right below.
+{48362}{48401}Turn towards me.
+{48805}{48901}Turn this way, Princess.|You can do it.
+{48908}{49026}Turn around, turn around,|turn around...
+{49020}{49068}Turn to me, Princess...
+{49064}{49116}Turn... turn around...
+{49131}{49259}...turn around, turn around,|turn around...
+{49273}{49345}Turn to me, my Princess.
+{50097}{50195}- Can we get a chocolate ice cream?|- Yes darling, but we'll have to be quick.
+{50201}{50233}Why?
+{50236}{50324}Oh, I forgot to tell you: we have to|be at the Prefect's at eight sharp.
+{50325}{50381}We are invited to supper.
+{50381}{50466}- To where?|- At the Prefect's.
+{50474}{50615}Have pity, Lord. I'm forsaken.|Not another dinner at the Prefect's.
+{50619}{50688}- By the way, your mother is invited.|- Oh, perfect!
+{50689}{50738}Why don't the two of us go to dinner?
+{50739}{50806}We'll stop by the Prefect's |afterwards, for coffee, ok?
+{50831}{50906}I will not go!
+{50909}{50966}All right, I get the message!|I'll tell him we're not coming.
+{50972}{51048}It'll just be you and me.|Right?
+{51076}{51186}- Good evening, Rodolfo!|- Good evening, Mr. Prefect.
+{51188}{51285}So, I'll see you later at my house for|dinner. I'll expect you both today.
+{51291}{51356}It's very kind of you.|We'll be there at 8:00 sharp.
+{51356}{51400}Perfect.
+{51489}{51550}- Where is she?|- I don't know
+{51553}{51637}- She has to be here. I'm sure.|- You're here?
+{51639}{51682}- Good evening.|- Good evening.
+{51685}{51744}- Be on time tomorrow, got it?|- Yes, Mr...
+{51745}{51821}- Did you unload the stuff from the car?|- Yes, sir.
+{51828}{51951}It's silk. Don't ruin it.|It costs a bundle.
+{51960}{52079}- Quite an opera, wasn't it?|- Beautiful, beautiful.
+{52110}{52191}- Is that one of your curtains?|- Which one?
+{52199}{52334}That one? No, it must belong|to one of my colleagues.
+{52366}{52437}He did it to me again!|That bum!
+{52459}{52537}- Come on, let's go.|- Wait a minute, it's pouring.
+{52539}{52640}- Bring the car around to the front, please.|- It's just a block away!
+{52650}{52698}All right, you wait here,|I'll go get it.
+{52705}{52781}When I come back I'll pull up to|the curb and honk the horn.
+{52807}{52875}Ferruccio, give me the key.|Give me the key!
+{52909}{52957}Don't give me the house key.|Give me the car key!
+{52968}{53006}- I have it.|- Come on, come on, come on!
+{53017}{53071}Wait a minute, the car?|What's wrong with you?
+{53071}{53097}It's ok. I'll watch it.
+{53097}{53146}Keep him busy, you know,|the jerk the eggs fell on.
+{53153}{53230}Just keep him busy until I make|my get-away. All right? Ciao!
+{53240}{53304}But the silk is in the car!|Be careful!
+{53814}{53881}The least you could have done|is come get me with the umbrella.
+{53889}{54000}You're just plain rude, Rodolfo. Look what|a mess I am from being in the rain.
+{54009}{54116}Plus, if there is one things that drives me crazy|is having this dinner at the Prefect's.
+{54144}{54214}I knew it.|I'll be hiccuping all night.
+{54219}{54339}I always get them when somebody makes|me do something I don't want to do.
+{54345}{54434}It doesn't take much to make me happy,|I think I'm easy to please.
+{54440}{54544}A cup of chocolate ice-cream is fine.|Maybe two!
+{54550}{54629}A nice walk together|and let nature take its course.
+{54634}{54729}The fact is that...
+{54734}{54835}Buongiorno, Principessa!
+{54849}{54930}But this is incredible.|You owe me an explanation.
+{54935}{55019}No, you owe me an explanation!|But it's true...
+{55025}{55110}I'm sorry, but I stopped under a roof and|you fall from the sky into my arms.
+{55116}{55200}I fall off my bike and you're|waiting there to catch me.
+{55206}{55349}Finally, I do a school inspection and before I know|what's going on you're right before my eyes!
+{55356}{55412}You're even in my dreams.
+{55414}{55548}Please, leave me alone. I must tell you that appears|you may be seriously obsessed with me.
+{55549}{55627}Not that I blame you,|but even so...
+{55644}{55720}All right. I give up.|It's fate I guess.
+{55721}{55800}Where shall we drive, Princess?|The ocean! Do you like the sea?
+{55806}{55930}Yes, yes, I love the sea, but now you'd|better take me back to the theater.
+{55936}{55970}What's the matter?
+{55976}{56088}Excuse me, Princess, but would you happen to|know how to turn the windshield wipers on?
+{56081}{56137}Oh, God!|Step on the brakes!
+{56144}{56206}It's ok, Princess.|I'm in complete control.
+{56208}{56262}Just hang on.|It'll be all right.
+{56291}{56344}It's broken!
+{56351}{56407}When did you learn to drive?
+{56414}{56487}- About ten minutes ago.|- You need another lesson.
+{56489}{56605}- The top won't close.|- The door won't open.
+{56625}{56669}We're stuck!
+{56669}{56744}We'll get out of here, Princess.|I'll take care of it.
+{56745}{56811}The most important thing is|that you don't get wet.
+{56813}{56881}Here, Princess...|Cover yourself with this, take it.
+{56900}{56925}Thank you.
+{56926}{56976}Ok, we'll get out of here now.|Here we go.
+{56981}{57037}I'll take care of everything.
+{57119}{57187}Ok.|Here we go.
+{57189}{57276}Be careful, Princess.|Watch your step.
+{57337}{57425}Here we go.|There we are.
+{57450}{57519}Wait, Princess.|There's a big puddle!
+{57531}{57606}Wait here!|You'll get your feet wet.
+{57692}{57755}Here we go!
+{57910}{58001}- After you, Princess.|- Where are we going?
+{58009}{58079}Don't you remember?|We've already been here together.
+{58079}{58160}We were? When?
+{58169}{58221}The night when it was raining...
+{58228}{58299}I made you an umbrella|out of a pillow!
+{58305}{58421}It was a beautiful night. I put|the steering wheel on my shoulder...
+{58428}{58531}...and then I did a little waltz,|and when I stopped in front of you...
+{58537}{58584}...you kissed me.
+{58881}{58999}Princess, your cute little|behind is showing.
+{59109}{59215}Well, it depends on the person.|My father was like that.
+{59224}{59310}He had the ability to make|me do anything, you know?
+{59316}{59385}Maybe it was because|he understood me.
+{59390}{59451}I was just like putty in his hand.
+{59456}{59562}And every time, every time,|I'd say yes.
+{59565}{59699}You mean that this precious treasure,|that you're hiding within this jewel box...
+{59700}{59813}there's a way to unlock this jewel box|and convince you to say yes to me?
+{59814}{59876}It's even easier|than you may think.
+{59881}{59984}- You simply need to have the right key.|- Where is this key exactly?
+{59985}{60080}Heaven only knows.|It's clearing up.
+{60081}{60162}Wait! So, you were saying...|I mean...
+{60169}{60285}the key that always makes you say yes|has to come from heaven, right?
+{60285}{60312}Eh, yes.
+{60316}{60380}That's perfect.|I'll give it a try.
+{60386}{60517}I suppose the Virgin Mary could hear a prayer|and send the key in my way. It's possible.
+{60528}{60602}Mary, the key!
+{60676}{60773}Is this it?
+{60787}{60875}Do you really have to go home?|What about the chocolate ice-cream?
+{60877}{60946}- Let's get some now.|- No, not now.
+{60949}{61018}- Then when?|- I don't know.
+{61022}{61085}Well, are we going to let |heaven decide that too?
+{61087}{61138}No, for heaven's sake.
+{61140}{61216}Leave Mary alone. Don't bother|her over a chocolate ice-cream!
+{61272}{61371}No, it's much too important. We can't leave|something like ice-cream to chance.
+{61371}{61421}I have to ask her.
+{61434}{61481}Mary, please send someone to tell us...
+{61481}{61575}how long before we'll be allowed|to have this chocolate ice-cream!
+{61613}{61694}Seven seconds!|I'm certain of it.
+{61846}{61896}Here, this is my house.
+{61897}{61989}It is? You know, I've gone|by here a thousand times.
+{61999}{62069}I've always wanted to open|my store right out front.
+{62074}{62163}- The bookshop?|- Yes. Then I'll see you every day.
+{62169}{62213}Well, good-bye.
+{62214}{62325}You've been so nice to me.|All I want now is a hot bath.
+{62326}{62421}I... I forgot to mention...
+{62428}{62471}Yes?
+{62477}{62596}You can't imagine how much|I feel like making love to you now.
+{62603}{62694}But I'll never tell anyone,|especially you.
+{62700}{62763}Someone will have to|torture me to say it.
+{62769}{62884}- To say what?|- That I want to make love to you now.
+{62890}{62954}Not just once,|but as often as we can.
+{62960}{63007}But I'll never tell you that.
+{63014}{63119}I'd have to be crazy to confess|that I want to make love even here...
+{63119}{63194}...in front of your house,|for the rest of my life.
+{63264}{63345}Go! You should run|before it pours again.
+{63346}{63415}Goodnight, Princess.
+{63423}{63509}- You're all wet.|- Well, the suit is nothing.
+{63516}{63596}It's that hat that bothers me.
+{63603}{63702}I need a dry hat, but where can|I find one? It's pretty late...
+{63709}{63813}Your prayer...|I'll ask for it.
+{63820}{63983}Mary, please send someone|to give my friend a dry hat.
+{64191}{64300}Buonasera, Principessa.|Arrivederla.
+{64856}{64981}- Excuse me, waiter, the restroom?|- Pass the bar, on the left.
+{65196}{65280}If you don't get up|immediately...
+{65287}{65387}I swear on your father's deathbed|I'll never speak to you again...
+{65387}{65481}For the rest of my life!|I'm serious my dear.
+{65500}{65554}I'm going to count|to three now.
+{65560}{65663}And if you still won't get up,|I'll have to force you.
+{65669}{65706}One...
+{65731}{65775}Dora!
+{65813}{65855}That's it.
+{66051}{66119}Good girl.
+{66119}{66169}By the way, have you heard|who's getting married?
+{66169}{66213}No, who's getting married?
+{66213}{66306}Didn't I tell you?|That creep the eggs fell on!
+{66319}{66375}- What a joke!|- Are you serious?
+{66389}{66451}- Who's he marrying?|- I don't know.
+{66459}{66519}But I don't think she's coming,|she hasn't even shown up yet.
+{66525}{66581}Everybody's been standing around.
+{66581}{66612}- Guido?|- What?
+{66612}{66660}- I've been looking for you everywhere!|- What is it?
+{66661}{66724}- Your uncle.|- My uncle?
+{66725}{66781}Something just happened.|You have to see.
+{66783}{66850}- Where?|- Outside. The horse!
+{66850}{66880}- The horse?
+{66921}{66984}What's that? Uncle Lio!
+{66986}{67050}What happened to your horse?
+{67051}{67150}What a sight, I can't believe it!|What did they write on him?
+{67162}{67240}"Achtung! Jewish horse"|Oh my God!
+{67241}{67364}Usual barbarians and vandals. It's pretty|depressive and complete nonsense.
+{67370}{67408}They have no respect.
+{67414}{67533}Oh, uncle Lio, don't get upset.|They just did it because they...
+{67544}{67660}No, this wasn't just a mindless prank|They were sending a message.
+{67666}{67732}I think you'll better|get used to it, Guido.
+{67739}{67817}- They'll start with you eventually.|- With me?
+{67824}{67886}Uncle Lio, what could possibly happen?
+{67888}{67974}The worst they can do is undress me,|paint me yellow and write...
+{67980}{68032}"Achtung! Jewish waiter"
+{68032}{68062}Come on!
+{68082}{68139}I didn't know the horse|was Jewish, I swear it.
+{68145}{68214}Let's go. I'll clean him up|tommorow, is that ok?
+{68219}{68281}Come back inside now.
+{68844}{68944}- Guido, look! Near the front desk.|- Look where? No!
+{68994}{69056}Dora! But...
+{69077}{69131}Wait. I'm gonna surprise her.
+{69321}{69430}- ...that would be so nice...|- Dora? Dora, I want you to... hello.
+{69435}{69489}Come with me.|I want you to meet Fido Giovanardi.
+{69505}{69554}- Who?|- Fido Giovanardi!
+{69707}{69744}Guido!
+{69836}{69934}Doctor Lessing!|Where are you up to?
+{69940}{70090}I got an important telegram.|I must leave immediately for Berlin.
+{70096}{70221}- What are these flowers?|- They're for you, for your departure.
+{70231}{70325}I'll tell you what: I'll take one.
+{70337}{70444}I'll give it to my wife:|Guido's flower.
+{70446}{70526}I truly enjoyed myself with you, Guido.
+{70531}{70674}You're the most amazing waiter|that's ever been my fortune to know
+{70675}{70771}Thanks, Doctor. I have to say you're the|most cultured customer I've ever met.
+{70773}{70821}Thanks.
+{70826}{70881}Good-bye, Doctor Lessing.
+{70886}{70961}By the way...
+{71001}{71086}"If you utter my name...
+{71092}{71215}I won't exist anymore.|Who am I?"
+{71228}{71326}"If you utter my name,|I won't exist anymore."
+{71339}{71401}"I won't exist anymore..."
+{71422}{71526}What did he say?
+{71572}{71618}It's "silence"!
+{71622}{71801}Brilliant. If you say the word,|it's not there anymore. It's silence.
+{71824}{71965}I'm not talking about Berlin, in the countryside,|if you can imagine. In Crewneck.
+{71971}{72056}Third grade.|Listen to this word problem.
+{72063}{72146}Really, it's quite shocking.|The problem...
+{72153}{72243}Supporting a lunatic costs|the State 4,00 marks a day.
+{72249}{72315}Supporting a cripple,|costs 4,50 marks.
+{72321}{72401}An epileptic,|3,50 marks.
+{72407}{72507}Figuring the average of|4,00 marks per each day...
+{72514}{72615}and considering there are 300'000 of them,|how much would the State save...
+{72621}{72723}if these individuals were simply|eliminated, eradicated?
+{72723}{72781}Completely unbelievable!
+{72784}{72900}That is exactly how I reacted.|Completely unbelievable!
+{72904}{72957}I can't believe|an elementary school child...
+{72961}{73016}is expected to solve|something like this.
+{73024}{73144}It's a difficult calculation.|The proportions, the percentages.
+{73150}{73215}They need some algebra to|solve these equations, right?
+{73221}{73275}That would be high school|material for us.
+{73281}{73413}No, no, it's just multiplication. What|did you say it was? 300'000 cripples?
+{73415}{73481}- Yes|- 300'000 times four...
+{73481}{73591}We'll be saving 1'200'000 marks|a day, if we kill them all.
+{73599}{73674}- It's easy!|- Exactly! Bravo.
+{73680}{73810}But you're an adult. In Germany seven-year|olds are given these problem to work out.
+{73817}{73873}The most amazing race indeed!
+{73984}{74061}"Buongiorno, Principessa".
+{74073}{74175}- What did you say?|- I said "Buongiorno, Principessa"
+{74181}{74246}See, it's right here, on the cake.
+{74754}{74837}Dora, why are you just standing|there? Come on, let's go!
+{74844}{74948}Let's go dance.
+{75881}{75959}Thank you, thank you very much,|thank you.
+{75974}{76067}Just a couple of things, since you|pretty much know it all by now...
+{76069}{76129}and have known|for several years.
+{76136}{76229}Dora and I, we were born|on the same block.
+{76234}{76363}Went to the same school together,|and had many of the same friends.
+{76366}{76444}In short,|Dora is the woman of my life...
+{76451}{76549}and I'm the man of her life,|and so...
+{76556}{76634}we've made the decision to get|married within few months.
+{76640}{76723}And you're all officially|invited on April the 9th...
+{76729}{76800}to the Basilica of|Santa Maria del Pellegrino.
+{76802}{76894}Then we'll have a celebration where|we eat, drink and dance 'till dawn...
+{76896}{77015}and everyone can feel happy|just the way we feel tonight.
+{77015}{77051}- Bravo!|- Thanks.
+{77104}{77291}- Bravo!|- Playboy, come on, kiss her! Kiss her!
+{77431}{77515}- Guido! What's wrong with you?|- Nothing.
+{77529}{77579}- You all right?|- Fine, fine. I'm fine.
+{77581}{77664}Hey, you put this armchair, right here,|in the middle of everything?!
+{77667}{77709}Guido, are you all right?
+{77718}{77804}- I'm fine. Fine, I'm fine, really. |- I'm so sorry, Guido.
+{77806}{77861}- No, I'm all right. I didn't hurt myself.|- No, I meant...
+{77865}{77919}- How's the party going?|- Everything is fine.
+{77923}{77992}Bravo, bravo. Go back.|I'll take care of all this, sure, go ahead.
+{77994}{78101}I'm fine. Sure. Go ahead. Thank you.|Ok, let's go.
+{78306}{78361}- Guido?|- What?
+{78365}{78412}Are you all right?
+{78415}{78466}I'm fine, I'm fine!|Why is everyone asking me?
+{78469}{78549}Have I done something out of the ordinary?|Is anything wrong?
+{78550}{78646}No, no, no, no.|Everything seem to be fine.
+{78650}{78714}But why don't you just...|go back to the kitchen.
+{78721}{78801}- All right.|- Guido!
+{78815}{78905}- Yes?|- The kitchen.
+{78940}{79005}But they moved everything|around tonight.
+{79011}{79120}Look where they put the kitchen,|for heaven's sake!
+{79361}{79469}- Peekaboo! Peekaboo! Guess who, Rodolfo?|- Who is it!?
+{79475}{79545}It's me!|What's the matter, you've gone soft?
+{79550}{79612}- Bruno!|- Signorina.
+{79624}{79704}We finally have the chance|to meet each other.
+{79710}{79750}His manners are atrociuous.
+{79766}{79835}You were scared to introduce me,|you sly dog!
+{79846}{79940}Now you don't need to come|with us to the brothel anymore!
+{79961}{80056}I'm sorry for disturbing you.|And so, felicitations!
+{80064}{80155}Be happy, you sly dog!
+{80161}{80211}What a jolly fellow!
+{80344}{80431}I'm terribly sorry,|it's nothing.
+{80438}{80500}I'll pick it up.
+{80822}{80875}Principessa!
+{80880}{80980}You're here as well?
+{81357}{81439}Please, take me away.
+{81871}{81940}If I can have your attention...
+{81946}{82059}We present this magnificient offering to|you, in honor of this singular occasion.
+{82065}{82184}The ritual cake of Ethiopia!
+{83757}{83876}Thank you!|Music, maestro!
+{83983}{84070}- Here's to you|- Thanks a lot.
+{84097}{84181}If you would, Princess.
+{84187}{84266}But he's...
+{84272}{84362}Hurry up now, please, Princess.
+{84944}{85019}I'm sure I know...
+{85128}{85231}He's that jerk who broke|the eggs on me!
+{85313}{85424}Dora. Dora!
+{85485}{85585}Dooraaa!
+{86222}{86298}No!|Oh, Ferruccio!
+{86300}{86406}He's got the keys to the house,|I can't believe this is happening.
+{86531}{86630}I need some wire.|I can open it if I get some wire.
+{86629}{86682}Here's some!
+{86681}{86806}I can do amazing things with wire, Princess.|My father taught me how.
+{86830}{86924}I used to make toys out of wire|when I was a kid.
+{86950}{87055}One, two and... three.
+{87148}{87198}Princess?
+{87959}{88062}Joshua?|Joshua!
+{88073}{88204}Joshua! Let's go. You're going|to make Mommy late.
+{88325}{88387}I was looking for my tank.
+{88390}{88468}All right, don't worry.|We'll find it. Let's go.
+{88474}{88548}Sit him here.|Where did you leave that tank?
+{88554}{88619}- It's on the stairs.|- I'll get it for you, ok.
+{88625}{88687}Hold the bicycle.|I'll spend half of my life...
+{88687}{88750}- ...searching for this tank.|- You're all dirty.
+{88750}{88825}You'd think I know where|it was hiding right now.
+{88825}{88904}Here.|Here you go.
+{88930}{88981}- Uptight, Joshua.|- Go, papa, go!
+{88981}{89088}- Slow down: you guys are crazy!|- You're gonna be late for class.
+{89112}{89200}Joshua, there's a horse!|In fact I see two horses!
+{89200}{89262}Wow! Two horses!
+{89295}{89363}Guido, stop ringing that bell!|I'm going mad!
+{89375}{89459}- It's not me, it's Joshua.|- It's not me, it's papa!
+{89459}{89554}- Stop it! Right now!|- Hey, relax.
+{89625}{89688}Turn, papa, turn!
+{89706}{89750}Beautiful!
+{89819}{89869}Here we go.
+{89881}{89928}- See you tonight.|- Ciao.
+{89951}{90024}- Ciao!|- Ciao, Dora. Ciao!
+{90037}{90080}Go fast, papa!
+{90081}{90229}Well, just this once.|One... two... three... lets'go!
+{90437}{90491}Can we buy this for Mommy?
+{90492}{90551}- How much does it cost?|- Fifteen lire.
+{90563}{90631}It's probably just a fake cake,|like your tank.
+{90637}{90715}Come on, we'd better get moving,|we're gonna be late, Joshua.
+{90750}{90799}"No Jews...
+{90800}{90887} ...or dogs allowed."
+{90887}{90937}Come on, Joshua, let's go.
+{90966}{91094}Papa, how come Jews and dogs|aren't allowed to go in that store?
+{91100}{91170}Because, they just don't want|Jews or dogs to go in.
+{91171}{91219}Everybody does the same thing.
+{91220}{91319}There's a hardware store, just up the street|west. They've done the same thing.
+{91322}{91395}They won't let Spanish people|or horses in their store.
+{91411}{91460}Further up ahead,|you find a drugstore.
+{91461}{91556}I was with a Chinese friend of|mine who had a kangaroo.
+{91558}{91660}I said, "May we?"|"No, no Chinese or kangaroos here."
+{91665}{91725}What can I tell you?|Some people just don't like them.
+{91731}{91806}We let everybody|into our bookshop.
+{91812}{91866}No. We're gonna|put our sign, too.
+{91872}{91945}- Is there anybody you don't like?|- Spiders. And you?
+{91951}{92021}I don't like Visigoths. So, starting|tomorrow we're gonna write...
+{92027}{92111}"No spiders and Visigoths allowed."|Ok?
+{92124}{92199}I'm sick and tired|of these Visigoths.
+{92466}{92505}Good morning.
+{92511}{92571}Everything's for sale, half price.
+{92576}{92671}- Mr. Orefice?|- What is it you want?
+{92676}{92781}- You have to come to the Prefect's.|- What do they want now?
+{92786}{92845}- He just went.|- Let's go.
+{92851}{92925}What did I do?
+{92976}{93051}- Were you with that man?|- Yes. Let's go.
+{93056}{93095}All right.
+{93101}{93150}- I will come with you, papa.|- No.
+{93156}{93225}You mind the store.|It won't take long, will it?
+{93231}{93310}- Not long at all.|- See? I knew.
+{93316}{93388}Make sure the customers |are treated well!
+{93388}{93441}I'll be back.
+{93480}{93534}Hello.
+{94424}{94529}- Buongiorno.|- Buongiorno.
+{95347}{95439}- How much is this?|- It costs 5 lire.
+{95445}{95553}No, it says here 10 lire.
+{95559}{95686}Everything's half price.
+{95709}{95834}Take this to your mommy|and tell her it's from Grandma.
+{95840}{95944}I don't really know grandma,|she's never come to visit us.
+{95950}{96063}- Have you been wanting to meet her?|- Yes.
+{96069}{96118}You'll meet her tomorrow.
+{96124}{96183}- Tomorrow?|- Yes.
+{96189}{96254}Because tomorrow|is your birthday...
+{96260}{96324}and your grandma want to|get you something special.
+{96331}{96441}Will it be a new toy-tank?
+{96448}{96487}No, it's a surprise.
+{96494}{96596}Give the letter to your mommy.
+{96598}{96644}Ciao, Joshua.
+{96651}{96748}Grandma, you forgot to take your change.
+{96898}{96935}Grazie.
+{96972}{97037}- When are you coming home?|- In an hour or so.
+{97044}{97118}I have uncle Lio bring some leftovers|from the hotel for tomorrow.
+{97129}{97168}- Ciao.|- Ciao.  - Ciao.
+{97169}{97249}- Then what did Grandma say?|- She's coming tomorrow.
+{97249}{97274}J                       E
+{97274}{97322}J EWISH STOR E
+{97322}{97359}It's about time!
+{97437}{97517}- It's time for your bath, Joshua.|- I don't wanna take it.
+{97524}{97606}- No arguments: take your bath.|- I just took one on Friday.
+{97612}{97657}On Friday, he took one on Friday.
+{97664}{97742}- And you can go change your shirt.|- I changed it on Thursday!
+{97742}{97792}Don't forget the flowers!
+{97799}{97861}They're outside. They're red.|I'll go and get them.
+{97874}{97917}I'll come with you, papa!
+{97917}{98017}No, you have to take a bath: go!|The water is getting cold, Mr. Stubborn!
+{98017}{98070}I don't wanna take it!|I don't wanna take it!|I don't wanna take it!
+{98076}{98140}Hurry up.|I have to go pick up grandma.
+{98380}{98461}- Where do you want the flowers?|- Just set them down. I'll be right there.
+{98461}{98486}Alright.
+{98770}{98832}I took one on Friday!
+{98861}{98886}Joshua?
+{98930}{98955}Joshua?
+{98992}{99080}- Have you seen Joshua?|- No. No, he must have run in there.
+{99086}{99166}- Listen: can you clean up that mess soon?|- Certainly
+{99172}{99261}- The flowers are so pretty. May I see?|- They are beautiful.
+{99261}{99320}- I'll bring them... you wanna see the flowers?|- Yes.
+{99323}{99361}I'll get them to come over to me.
+{99411}{99490}Calling the nightstand: come here, nightstand.
+{99505}{99630}Schopenhauer... willpower,|I want the stand to move towards me.
+{99632}{99715}Come, come, come...
+{99715}{99777}...ok, that's enough. You may stop.
+{99780}{99880}This little nightstand looks awfully dirty.
+{99898}{99992}Buongiorno, Principessa!
+{100111}{100179}He can already read and write?
+{100179}{100269}- For quite some time now.|- You did a good job.
+{100273}{100303}Here we are.
+{100336}{100361}Let me help you out.
+{100373}{100416}I'm fine, I can manage.
+{100967}{101017}Dora, what's wrong?
+{101652}{101683}Are we there?
+{101717}{101790}No, it's just a crossing.|Come on up here, son.
+{101885}{101950}Will you tell me|where we're going now?
+{101950}{102010}What do you mean, where?|Come on, come on.
+{102017}{102072}You must have asked me |a thousand times, already.
+{102073}{102192}We're going off to... We're going to that place...|Help me.
+{102204}{102254}It's a place...
+{102260}{102292}Where are we going?
+{102292}{102317}Wait a second.
+{102323}{102435}It seems to me this is a special day for you,|isn't today your birthday?
+{102448}{102529}You've always said you wanted to go on a trip!|And see: so here we are.
+{102535}{102599}It took me months to plan this.|Are you kidding?
+{102660}{102713}You know what? You're gonna be surprised.
+{102723}{102804}I can't tell you.|I promised mom I wouldn't tell you.
+{102804}{102875}And you know how she is.|She'll get mad, right?
+{102904}{102941}And it makes me laugh.
+{102941}{103073}You know, my papa planned something like this|for me when I was a little kid like you.
+{103104}{103179}It was funny to me, because...|like now.
+{103223}{103266}We were going...
+{103298}{103418}Don't make me say. I don't wanna tell you,| I want you to see for yourself.
+{103423}{103541}It was really a surprise.|You know, it makes me... makes me laugh.
+{103598}{103629}I'm tired, pop.
+{103641}{103691}You go to sleep, then.
+{103823}{103854}Uncle Lio...
+{103866}{103960}Where are we going?|Where are they taking us?
+{104535}{104572}Here we are.
+{104585}{104672}Just as we planned.|And we're gonna be leaving right on time.
+{104679}{104722}What organization!
+{104729}{104797}- You've never been on a train, huh?|- No. Is it nice?
+{104797}{104841}It's really nice! You'll see.
+{104841}{104960}It's all wooden inside. And there's no seat.|So everybody get to stand up the whole way.
+{104960}{105047}- Why there're no seats?|- What? Seats on a train?
+{105047}{105110}No, it's obvious|you've never been on one!
+{105116}{105172}No, everybody|stands real close together.
+{105197}{105235}Are you kidding me?
+{105241}{105341}Do you see how big this line is?|I got the last few tickets that would even avail.
+{105360}{105469}Let's move, let's go, uncle Lio.|I don't want them to say "Full, too late...
+{105469}{105520}...this train is full." |Wait up, fellas.
+{105535}{105647}We've got a reservation!|Look at that crowd.
+{105654}{105728}Oh, well. Here we go, Joshua.
+{105778}{105847}Here we are!|We made a reservation!
+{105891}{105953}Thanks a lot! Here we go.
+{106028}{106176}- How may I help you, madam?|- There's... there is an error.
+{106191}{106235}How's that? An error?
+{106260}{106328}My husband and my son|are on that train.
+{106372}{106422}What's your husband's name?
+{106451}{106498}Orefice Guido.
+{106685}{106841}Also Orefice Joshua|and Orefice Eliseo are on the train.
+{106860}{106935}There's no error. What error?
+{106978}{107094}I want to board that train, too.
+{107097}{107203}- We're set to go, sir.|- So send them off.
+{107222}{107272}Go on, move out!
+{107328}{107409}Return home, madam, please.
+{107416}{107491}Wait! I want to get on that train.
+{107741}{107822}I believe I was clear: stop the train!
+{108747}{108797}Mom's here!
+{108822}{108859}Dora...
+{108878}{108959}They stopped the train|to let mom get on.
+{112687}{112756}Uncle Lio, take.
+{113780}{113850}- Here I am.|- He's tired.
+{113857}{113980}Hey, Joshua, did you see this place?|Is really something, isn't it?
+{114019}{114090}Papa, I didn't like the train.
+{114090}{114171}I didn't like it either.|We'll take the bus back, ok?
+{114171}{114315}Hey! All you soldiers! On the way back we're gonna |take the nice big bus! The one with seats!
+{114315}{114346}I told them.
+{114352}{114414}- Hmm, that's better.|- I think so.
+{114452}{114531}There, you see?|They have everything organized here.
+{114546}{114633}Did you see all those people?|They are lined up outside trying to get in.
+{114633}{114718}They are even cutting in line, they're wantin' so bad.
+{114721}{114801}Will you told me which game, papa?
+{114808}{114874}Of course, I should have told you this before.
+{114876}{114983}The whole thing is a game, is that game where... eh...
+{115002}{115127}We're all players, right? You know what I mean?|It's all organized very carefully.
+{115133}{115189}The rules are...
+{115202}{115258}...the men are over here,|the women are over there.
+{115271}{115371}Then there's the guards. |They give us our schedules.
+{115371}{115446}It's pretty hard, and they make it complicated. And...
+{115458}{115583}...if someone makes a mistake, well,|they get sent home right away, right away.
+{115589}{115639}That means you have to be very careful.
+{115653}{115728}But if you're real clever,|you win first prize!
+{115745}{115814}What's first prize, papa?
+{115820}{115889}Well, you know, first prize.
+{115920}{116020}- A brand new tank, Joshua.|- But I already have a tank.
+{116027}{116134}No, but this one's much better!|It's a real one, it's new and it works!
+{116139}{116189}A real one? Nooo!?
+{116195}{116270}Yeah! See: that's why|I didn't wanna tell you.
+{116479}{116554}Where's Uncle Lio going?
+{116554}{116627}He's on another team.|It's all organized. You see?
+{116645}{116708}- Bye, Uncle Lio!|- Ciao!
+{116770}{116834}Boy, a real tank!
+{117301}{117356}Wasn't I right, Joshua?
+{117370}{117413}Look: it's wonderful!
+{117414}{117458}What a great place!
+{117470}{117594}We'll better go before they take our beds.|Hold on: we've got a reservation.
+{117626}{117726}Here you go. |Coming through! Coming through!
+{117758}{117845}Here it is... no... where is? |There is.
+{117920}{117976}We can sleep real close.|It's perfect.
+{117995}{118033}Joshua?
+{118058}{118175}This place smells. How long we have to stay?|I wanna see mommy.
+{118191}{118233}We will go! Come on.
+{118233}{118303}- I'm starving!|- We'll be served soon.
+{118314}{118410}Plus they're always yelling!|They're really mean here!
+{118413}{118556}Well, they yell because first prize's so good, everybody|wants to win the tank, so they have to be tough.
+{118567}{118686}- How much longer 'till I see mommy?|- When the game's over you'll see her.
+{118700}{118752}When is it finished?
+{118784}{118876}It's finished when you make many points.
+{118889}{118976}The tank goes to whoever can|earn a thousand point first.
+{118982}{119080}I don't believe you.|Are we getting something to eat soon?
+{119082}{119155}A... a meal? ... a meal?
+{119166}{119239}Well,we just ask.|We're all friends here.
+{119239}{119330}- Look who's here. What's his name?|- Bartolomeo.
+{119332}{119380}Bartolomeo, can I ask you a question?
+{119389}{119497}Did the man who hands out|the bread and jam come by already?
+{119520}{119614}Can you believe it?|I guess we've just missed him by a second!
+{119645}{119742}He'll come back though,|when he returns for a second round later today.
+{119751}{119782}He'll be back.
+{120013}{120113}- What did he say?|- He wants somebody who speaks the language.
+{120120}{120182}He's going to explain|the camp's rules.
+{120263}{120335}- You speak German?|- No.
+{120632}{120713}The game starts now. If you're here you're in if not you're out.
+{120842}{120948}You have to score a thousand point to win. |If you do that you take home a tank.
+{120987}{121021}Lucky dog!
+{121282}{121378}Each day we'll be announcing who's in|the lead from that loudspeaker there.
+{121378}{121486}The one with the least points has to wear |a big sign each day that spell the word...
+{121488}{121541}... "Jackass" right on his back.
+{121738}{121821}We get to play the part of the |nasty guys who yell all the time.
+{121832}{121879}Anybody who's afraid loses points.
+{122332}{122446}There's three way a person can lose his points.|They would be as follows:
+{122444}{122517}One, turning in a big-cry baby.
+{122526}{122611}Two, telling everyone|you want to see your mamma.
+{122623}{122725}Three, if you're hungry and you want |us to bring you something to eat.
+{122725}{122775}Forget about it!
+{123037}{123112}It's very easy to lose points|here for being hungry.
+{123113}{123172}Just yesterday I was penalized 40 points...
+{123175}{123250}...because I was so hungry that |I had to have a jam sandwich.
+{123302}{123330}Apricot jam!
+{123397}{123439}He wanted strawberry.
+{123613}{123727}And don't ever ask for any lollipops,|because you won't get any.
+{123737}{123780}We eat them all!
+{123855}{123899}I ate 20 of them yesterday!
+{123927}{123974}What a tummy ache.
+{124000}{124043}But they were good.
+{124063}{124107}You bet.
+{124356}{124425}I'm sorry I have to leave,|but I'm playing hide and seek...
+{124431}{124489}...and I have to go before I get caught.
+{124773}{124825}- What's going on?|- No, no, no, don't ask me anything.
+{124825}{124906}I don't speak German. Ask Bartolomeo.
+{124919}{124971}Don't forget to tell me what he said, too.
+{125000}{125076}- One thousand points?!|- A thousand for the tank!
+{125081}{125125}Isn't this fun?
+{125144}{125176}These guys are crazy!
+{125203}{125304}This must weigh 500 pounds!|And it's about 3000 degrees!
+{125325}{125399}Vittorino, I can't cope anymore!
+{125400}{125486}- It's just your first one.|- What? How long we have to do this?
+{125485}{125562}- Until midnight.|- I'll never make it.
+{125589}{125662}Bartolomeo, what's wrong?|Where are you going?
+{125669}{125722}Infermery: I hurted my arm.
+{125794}{125852}Oh my God! |We're gonna die here, Vittorino!
+{125874}{125964}I can't take it anymore!|I'm gonna put this down.
+{125981}{126056}I'll tell them I can't do it.|What can they do to me?
+{126056}{126081}They'll murder you!
+{126081}{126144}- Eh?|- They'll murder you!
+{126206}{126262}- Where do I take this?|- To there.
+{126269}{126379}You must be joking, all the way |with this thing. I'll never make it!
+{126531}{126637}Vittorino, it's got to be|10000 degrees in here!
+{127568}{127612}Papa!
+{127633}{127686}Papa!
+{128068}{128200}Here we go.|How 'bout this? It's nice, huh?
+{128252}{128327}Don't worry. We're all signed up.
+{128344}{128433}I stopped over the office.|When I got there, guess what?
+{128446}{128496}The referee put me a sign and said...
+{128504}{128611}"No way, you and your son|aren't on the list. The dues aren't paid."
+{128618}{128663}Imagine him telling me that.
+{128681}{128744}I almost fell over.|I was so angry and upset.
+{128767}{128876}And then this guys said "You can go."|I said "No, you go!"
+{128883}{128932}"Joshua and I signed up."
+{128932}{129047}I told them "I want my number!"|So of course they gave me one right away.
+{129071}{129169}And look at this: |I had them put it here, too, to be safe.
+{129206}{129264}What a place this is.
+{129273}{129319}I've never had so much fun.
+{129369}{129486}Listen. Did you play with|some of the other kids?
+{129494}{129566}Yes, but the other kids don't|know about the rules.
+{129578}{129659}They said it's not true that|first prize is a tank.
+{129667}{129730}And I am the only one |who knows about the points.
+{129748}{129847}Of course they say that to you! |They want to be sure that they beat you.
+{129853}{129893}They are so sneaky.
+{129905}{129997}But Joshua: they just want the tank!|Don't you fall for that.
+{130004}{130085}How many points did we make so far today?
+{130102}{130142}Today we make around 50.
+{130150}{130284}Well 48. They took two points 'cause...
+{130289}{130372}...well, I tripped while I was... playing hopscotch.
+{130392}{130437}I tripped, you know, I fell all over.
+{130444}{130493}We...
+{130517}{130600}laughed like crazy today!|I died laughing!
+{130615}{130655}Boy, did I have fun!
+{130665}{130740}I can't wait to start|all over again tomorrow!
+{130753}{130852}Hopscotch, tug of war|and ring around the rosy.
+{130883}{130983}Every game.|I don't even remember all of them.
+{131004}{131074}"Stop! I can't play anymore!" I said.
+{131109}{131223}- Did you eat today?|- Yes, but I didn't even ask for a snack.
+{131236}{131335}Bravo!|That means you were able to earn 12 points!
+{131346}{131405}48 for me, 12 for you...
+{131419}{131449}That's sixty!
+{131464}{131573}At 60 points we already won a prize,|and just wait 'till I show it to you.
+{131581}{131653}A plain piece of bread, with no jelly on it, Joshua.
+{131663}{131735}This is for you, how about that?
+{131755}{131791}Thank you.
+{131815}{131906}- Is 60 points a lot?|- Are you kidding me? Sixty points?
+{131918}{132005}That's enough to put us in front!|It's really a lot.
+{132044}{132138}Hey, look who's here!|Bartolomeo!
+{132158}{132194}Everything worked out?
+{132211}{132299}Any worse ...|I got 20 of them now.
+{132428}{132491}We got a whole lot more.
+{132520}{132589}Don't tell him that.|We're gonna beat everyone!
+{132799}{132945}Halt! I already told you:|get back inside now!
+{132956}{133031}Old ladies and children don't work.
+{133040}{133125}The rest of you, downstairs!
+{133139}{133187}Let's go, girls, quickly.
+{133257}{133332}That one's new.|She learned right away.
+{133352}{133430}The lady upstairs, who let us out,|she seemed nice at first.
+{133440}{133485}Now she's the worst of all!
+{133501}{133567}At least she didn't send|the old ladies and children to work.
+{133577}{133676}Listen: they don't send old people and|kids to work because they murder them!
+{133707}{133785}One of these days you're going|to hear someone calling out...
+{133796}{133862}"Come on, kids! Come on, let's go!|Time for a shower!".
+{133882}{133958}They end up in... the gas chamber.
+{134211}{134253}Down the ztairs!
+{134342}{134390}How can I do this?
+{134418}{134460}Vittorino!
+{134485}{134572}Where... where do they find|all these anvils?
+{134585}{134641}Papa, papa!
+{134662}{134767}Joshua! How do you find us?|You're not allowed to be here!
+{134782}{134821}Go! Go away!
+{134837}{134890}Why aren't you playing with|the other children?
+{134902}{135017}I heard a soldier tell the kids that|everybody has to take a shower.
+{135028}{135098}And I don't want to, I just want to play.
+{135108}{135146}- You have to take a shower!|- No!
+{135172}{135236}- Yes!|- No, I won't do it!
+{135253}{135296}You heard me!? Get going!
+{135312}{135401}What's happening here, papa?
+{135417}{135547}We're making... we're making... the prize.
+{135556}{135632}Making a tank.|We're all working on its tracks.
+{135651}{135751}That was supposed to be done by now.|It's going slow, but it's fun!
+{135768}{135892}We're really busy you have to leave!|Get going and take a shower!
+{135904}{135981}I don't wanna do it!|I don't wanna do it!|I don't wanna do it!
+{135991}{136098}You gotta listen to me now:|If I'll tell mommy, you'll lose ten points!
+{136108}{136213}Now go over there and hide.|We'll go back together when I'm done.
+{136231}{136283}Stay out of sight.
+{136294}{136349}This sure is fun.
+{136726}{136775}Remove it all!
+{136774}{136889}Take everything off!|Hang your clothes over there!
+{136902}{136939}You'll get them back|after the shower.
+{136949}{136987}Forward!
+{137063}{137153}Remember your number|to get your clothes back!
+{137254}{137324}Women and children|will shower together.
+{137344}{137385}Did you hurt yourself, miss?
+{137719}{137770}Thanks, Bartolomeo.
+{137764}{137867}Joshua, from now on, you're gonna |have to hide here the whole day.
+{137879}{137939}If they see us now it's over.|We're disqualified.
+{137962}{138000}What do I have to do?
+{138010}{138090}Nothing, you have to stay.|Vittorino, help me out.
+{138098}{138144}You have to hide here the all day,|understand?
+{138154}{138236}Don't let anyone see you, especially|those mean guys who yell all the time.
+{138254}{138278}You hear me?
+{138291}{138331}Remember: you have to stay hidden!
+{138339}{138379}I know it's the hardest part.
+{138453}{138571}But if we get this right, the tank|is ours. It's worth 120 points.
+{138588}{138673}I'll take you to work every day |and hide you.
+{138679}{138725}You'll desappear. Who are you?|I don't know you.
+{138733}{138770}I've never see you before.|You're gone.
+{138779}{138814}Got it?
+{138843}{138878}Josuha?
+{138986}{139031}I got you!
+{139088}{139129}Bravo!
+{141412}{141518}Anybody here?|Am I disturbing anyone?
+{141527}{141591}{Y:i}Bitte? Bitte?
+{141687}{141755}Joshua, come here!
+{141813}{141868}Hurry up, come on!
+{142045}{142106}Buongiorno, Principessa!
+{142108}{142216}{Y:i}Last night, |I dreamt about you all night!
+{142226}{142356}{Y:i}We were going to the movies. |You were wearing that pink dress...
+{142360}{142413}{Y:i}that I really like.
+{142418}{142477}{Y:i}You're all I think about,|Princess.
+{142488}{142566}{Y:i}You are always in my heart|And now...
+{142566}{142628}{Y:i}Mommy!
+{142628}{142753}{Y:i}Pop carries me in the wheelbarrow, |but he doesn't know how to drive!
+{142758}{142816}{Y:i}We're always crashing!
+{142832}{142882}{Y:i}It's very funny!
+{142888}{142989}{Y:i}Run! Run! The mean guys|who yell are behind us!
+{143001}{143082}{Y:i}- Where?|- Over here! Over here!
+{143094}{143146}{Y:i}Come on! Hurry up! We gotta go!
+{143484}{143548}Papa, are they dry yet?
+{143553}{143637}Yes, they're dry.
+{143659}{143729}Here... catch.
+{144175}{144259}Bartolomeo, where is Vittorino,|Alfonso and all the others?
+{144279}{144335}They didn't make it.
+{145928}{146021}"If you say my name,|I'm not there anymore."
+{146045}{146099}It's silence.
+{146251}{146314}The Grand Hotel.
+{146478}{146521}Guido.
+{147040}{147154}Guido. Where have you been?|We were worrying about you.
+{147155}{147196}They're half crazy!
+{147201}{147251}I mean, they're half crazy!|All of them!
+{147279}{147341}The man who does the check-ups,|the Captain...
+{147347}{147384}He's a friend of mine.
+{147384}{147439}I used to be his waiter at the Grand Hotel.
+{147441}{147539}He said they're having a dinner|with all the officials and their wives.
+{147539}{147584}It's a pretty big deal.
+{147584}{147654}He asked me if I was available|to wait table for these people.
+{147694}{147807}I hope the man's trying to help us.|Maybe he can get us out of here.
+{147842}{147970}Jousha, listen...|Joshua?
+{147991}{148035}Bartolomeo, where's Joshua?
+{148065}{148133}Where can he be? Joshua?
+{148210}{148278}Joshua?
+{148338}{148398}What are you doing?|Come here!
+{148405}{148488}- No.|- Come on out of there!
+{148488}{148602}- No.|- Don't tell me no. |Come on out to papa!
+{148610}{148716}Come on, come on out here! |Look at you. You're all dirty.
+{148721}{148763}Where have you been?
+{148797}{148878}I was... I told you I was |playing that game of rummy.
+{148787}{148978}They make buttons and soap|out of us.
+{149060}{149180}- What are you saying?|- They burn all of us in the furnace.
+{149201}{149246}Where did you hear this?
+{149272}{149328}A man who was crying over there.
+{149331}{149422}He said they burn us and|make us into buttons and soap.
+{149487}{149566}Joshua. Come on,|you think that's true?
+{149568}{149623}You really believed all that stuff?
+{149623}{149723}Come on! I presumed you were |a kid who was very intelligent!
+{149736}{149843}Buttons and soap out of people?|That's completely absurd!
+{149843}{149888}That'll be the day!
+{149899}{149947}You really believed that?
+{149964}{150086}Just imagine. Tomorrow I get up and|wash my hands with Bartolomeo...
+{150086}{150136}He would make some good soap.
+{150146}{150189}Then I'll button up|with Francesco.
+{150261}{150322}Look! I just lost Giorgio!
+{150324}{150394}Does this look like a person or what?
+{150409}{150511}Come on! You fell for it!|They were just teasing you!
+{150511}{150581}Buttons and soap!|What more did they say?
+{150582}{150652}That we get cooked in the furnace.
+{150738}{150824}They burn us up in the oven.
+{150859}{150962}They burn us in the oven.|You're too much...
+{150963}{151028}You believe everything they tell you!
+{151030}{151090}Come on!|I've seen of a wood oven...
+{151090}{151169}but I've never seen|a man-oven before.
+{151185}{151277}"I'm out of wood!"|"Ok, take this lawyer! Let's put him in."
+{151313}{151368}"This lawyer isn't dry enough to burn.
+{151368}{151424}Look at all that smoke he's making!"
+{151428}{151503}Come on, Joshua! It's ridiculous!
+{151504}{151570}Buttons, soap and ovens!
+{151570}{151627}Let's be serious for a second.
+{151627}{151689}I have a sack race|with the bad guys tomorrow.
+{151692}{151732}And I need your advice to...
+{151735}{151804}Ok papa, that's enough.|I want to go home.
+{151872}{151950}- When?|- Right now.
+{151954}{152050}But it's raining now. You'll come| down with a fever of 110!
+{152050}{152108}I don't care.|Come on!
+{152142}{152209}Fine with me.|If you want to go... we go.
+{152259}{152346}We'll get our stuff|and we'll get going, ok?
+{152355}{152448}- You mean it?|- Certainly, we can leave anytime.
+{152449}{152503}What do you think,|they force people to stay?
+{152504}{152548}Wouldn't that be something!
+{152580}{152620}That'll be the day.
+{152625}{152701}Ok, let's pack up all our bags|and get out of here.
+{152704}{152759}I'll carry out this stuff.
+{152760}{152815}Too bad. We were in the lead|for a while.
+{152826}{152873}Now we'll be off the list.
+{152871}{152964}Oh, well, I'm sure some other kid|will enjoy playing with that tank.
+{152964}{153035}There aren't other kids.|I'm the last one.
+{153045}{153110}Don't be crazy.|The place is full of kids.
+{153110}{153151}We came in with a bunch of them.
+{153151}{153200}- Where are they then?|- What do you mean?
+{153201}{153269}They're all hiding.|They're not supposed to be seen.
+{153286}{153386}- This game is serious!|- I just don't get this game, papa.
+{153386}{153449}How many points do we have so far?
+{153455}{153593}687 give or take a few.|I told you this already.
+{153618}{153719}Come on, let's go. We're in first place,|but if you want to go, it's all right.
+{153719}{153816}- We're in first place?|- Yeah, first place, I told you.
+{153824}{153906}Anyway, we're quitting, come on.
+{153910}{153999}I saw the scores yesterday.|But it doesn't matter anymore.
+{154012}{154076}Ciao, Bartolomeo.|Joshua and I are leaving.
+{154076}{154131}We're fed up. |We'll see.
+{154132}{154211}By the way, that big tank is ready.
+{154215}{154299}But remember: before you move it |or even start the engine...
+{154299}{154407}...be sure to clean the spark plugs.|And open up the throttle...
+{154407}{154527}...because, if you don't the... |the tracks won't work properly.
+{154527}{154619}And polish the cannon.|That really came out beautiful!
+{154622}{154687}And before you take off,|you better test the brakes.
+{154689}{154755}Alright. Me and Joshua are leaving.
+{154755}{154806}He wants to quit the game |so we're gonna go.
+{154829}{154897}Too bad! We could have gone |home with a big tank...
+{154897}{154945}...but we'll take the bus.
+{154946}{155022}Ciao everybody! Me and|Joshua are leaving now.
+{155022}{155085}We're tired of this place,|so we're heading back home.
+{155088}{155126}So long!
+{155126}{155192}Come on, Joshua. We better|hurry or we'll miss the bus.
+{155322}{155478}Joshua, let's go.|Let's go.
+{155478}{155595}But it's raining. I'll come|down with fever of 110!
+{157637}{157762}Joshua! Joshua,|it's me, it's papa!
+{157777}{157843}I have to tell you|something important! Come here!
+{157869}{157944}That little rascal's been running|from me since this morning.
+{157944}{158040}- Is there really a kid?|- One? There must be two thousand!
+{158042}{158093}They're like mice.|They're all over the place!
+{158100}{158189}Those creeps want the tank!|Stop!
+{158189}{158220}Wait.
+{158283}{158324}I think I have him spotted.
+{158337}{158392}Looks to me like he's nearby.
+{158395}{158509}Here: go look. Go see if he's|hiding in that box.
+{158510}{158582}You be careful! I'll stay|and keep an eye out for you.
+{158798}{158850}Papa, he's there, he's there!
+{158850}{158902}- Did he have brown hair?|- Yes.
+{158909}{158988}That's the one I saw.|His name is... Schwanz.
+{158998}{159069}He's been in there for three|weeks, earning points.
+{159079}{159140}But since you found him,|he's been eliminated.
+{159152}{159197}Eventually, we'll find the others.
+{159237}{159323}- How many are there?|- They're everywhere, hundreds of them.
+{159324}{159384}It's just they're all out of sight.
+{159664}{159751}- Papa, look there!|- I know, it's their hideout!
+{159790}{159915}Got ya, got ya, got ya!|They're all out! Come on, let's go. Let's go.
+{160075}{160178}- Oh, no! We've been spotted!|- Doest it mean we've lost?
+{160179}{160256}No! No, listen: |she's coming over to get you.
+{160260}{160336}Now you have to stay very quiet.|You're never allowed to speak.
+{160339}{160400}It's part of the game.|Do you understand?
+{160413}{160451}Swear it!
+{160498}{160610}- Swear it!|- I swear.|- Bravo.
+{160646}{160741}It will be fun: they all talk strange.|You can't understand a thing.
+{160743}{160789}So always be quiet, all right?
+{160791}{160871}Listen carefully: we're real|close to winning first prize.
+{160872}{160979}You know, they're rounding up everyone in|first places. So play the "silence game".
+{160979}{161041}Not a word, Joshua, not a word.
+{161164}{161217}Why are you here|with the children?
+{161217}{161247}He was over at...
+{161240}{161307}Shut up!|You are not permitted to speak!
+{161312}{161384}- Understood?|- I swear.
+{163056}{163143}I must talk to you.|It's very important.
+{163146}{163247}- When? Where?|- I'll give a signal. Watch for my sign.
+{163633}{163689}Thank you!
+{164588}{164672}- Tzenk you.|- No, not "tze"... "tha"...
+{164672}{164714}- Tzenk you...|- "Thank you".
+{164718}{164793}- "Thank you."|- Thank you. Thank you!
+{164799}{164863}- "Thank you".|- Tank you... thank you.
+{164863}{164912}"Thank you"!
+{164912}{164962}Thank you, thank you.
+{165063}{165145}I told you speaking to the children it's prohibited.
+{166048}{166173}Doctor, you know, my wife is here.
+{166806}{166850}Eat slow.
+{166855}{166929}Eat slow, Joshua.|It's bad for you.
+{166935}{167055}We're in the lead.|We just might leave early.
+{167061}{167125}The things worked out, ok?|The game is almost over, son.
+{167131}{167216}Don't make a mistake|now that we're in the lead.
+{167221}{167310}Don't make a mistake.|Eat slow.
+{167858}{167932}It's important.|So, pay attention.
+{168091}{168222}"Heavy - heavy, ugly - ugly,|all yellow in reality…
+{168247}{168311}If you ask me what I am...
+{168320}{168389}I respond 'Quack, quack, quack'…
+{168581}{168669}When I'm walking along I go|'Poopoop'.
+{168679}{168760}Tell the truth: I am who?"
+{168889}{168951}It has to be a duckling, right?
+{169038}{169114}Isn't it a duckling?
+{169140}{169213}I am sure that is not!
+{169242}{169355}A veterinarian friend of mine|sent it to me from Vienna.
+{169375}{169513}Of course, I can't send him|mine until I solve this one.
+{169553}{169616}Duck-billed platypus...
+{169613}{169676}... I thought that what it was...
+{169676}{169737}but it doesn't go,|'Quack, quack, quack'
+{169741}{169830}All it ever makes is this stupid...
+{169865}{169952}So it's not a platypus after all.
+{169977}{170096}I translated it from German|for you few days ago.
+{170158}{170241}Well, how 'bout it Guido?
+{170271}{170352}Everything points|to a duckling.
+{170421}{170496}You have to help me, Guido.
+{170583}{170646}For heaven's sake...
+{170649}{170704}...help me!
+{170719}{170801}I can't sleep anymore.
+{171271}{171352}It's got to be the duckling!
+{175661}{175797}Joshua, Joshua, come here!|Here! Come on!
+{175839}{175965}- I'm tired.|- I know, it's ok. All right, Let's go.
+{176110}{176166}Where are we now, Joshua?
+{176171}{176242}I might have taken us|the wrong way.
+{176256}{176341}You dream sweet dreams for us,|Joshua.
+{176350}{176427}Maybe all this it's|really just a dream!
+{176428}{176485}That's what it is, Joshua.
+{176495}{176572}I know in the morning|mommy will wake us...
+{176575}{176682}and bring us two nice big glasses|of milk and coffee and cookies.
+{176706}{176758}First thing we'll do is eat.
+{176767}{176840}Then I'll make love to her|two or three times...
+{176880}{176922}if I can.
+{178396}{178453}Excuse me, Bartolomeo.
+{178484}{178559}They've called those two officials|over 20 times from headquarters.
+{178562}{178606} I think they escaped.
+{178607}{178684}- Can you understand what they're saying?|- You don't need to speak german.
+{178707}{178772}The war is over.|They're in complete panic.
+{178791}{178859}And those trucks, where are they going?
+{178871}{178945}The important thing is|to keep away from them completely.
+{178948}{178995}They leave full|and come back empty.
+{179017}{179068}You get where they're going?
+{179114}{179188}What about the women?|What's happening with them?
+{179195}{179289}What are we doing? We should get|out of this hell, before they find us.
+{179293}{179338}It's not like we |have any bags to pack!
+{179354}{179418}I've been hearing machine guns|for a couple of hours.
+{179433}{179490}I think they wanna get rid of the evidence.
+{179494}{179538}Listen, Bartolomeo, I'm leaving right now.
+{179543}{179629}I'll see you in Venice.|We'll start an anvil factory together!
+{179633}{179670}So long, guys.|I'm leaving.
+{180214}{180250}Joshua, come here.
+{180284}{180340}Look how mad they are!|They are furious!
+{180386}{180450}You see?|They're looking for you out there.
+{180463}{180519}That's what is going on.|Just for you.
+{180523}{180598}The fact is you're the only one|left that's still in the game.
+{180609}{180666}They're looking everywhere!|They're desperate.
+{180683}{180774}Tomorrow morning the game is over|and they'll present the award.
+{180776}{180876}If they don't find you, if you keep from|being discovered it's worth 60 points!
+{180879}{180930}How many points do we have already?
+{180934}{181011}We've around 940 points.|Plus 60?
+{181014}{181088}- First place!|- First place! We win!
+{180998}{181163}Mamma mia! Boy, are those guys ever mad!
+{181178}{181240}So, no mistakes tonight.|This will determine the winner!
+{181248}{181303}You go over there right now|and hide in that box!
+{181306}{181368}- What about Schwanz?|- What?
+{181434}{181506}Schwanz, the boy with the brown hairs, papa.
+{181536}{181629}Right... I forgot he was caught yesterday.|He was eliminated.
+{181631}{181715}So it's the safest place to hide.|Because nobody will look there again.
+{181725}{181846}Ready? Let's go, quick as lightning.|One, two, three... Go! Go! Come on!
+{181852}{181898}Quick! Get inside!
+{181964}{182054}Take this blanket in case you get cold.|Here, take it.
+{182056}{182112}I'll be back soon, Joshua. Very soon.
+{182122}{182216}I'll throw them off track.|"I saw him over there!"
+{183114}{183195}Papa, you scared me to death!|What are you doing here?
+{183196}{183276}Joshua, give me the blanket.|Do you feel cold?
+{183277}{183332}- No.|- Let me have your sweater then.
+{183340}{183413}I'll put it on a tree and make sure|I'll throw them off track, ok?
+{183415}{183462}All right? It's amazing.
+{183470}{183536}You should see how they are |looking for you out there.
+{183537}{183587}Everybody's screaming|"Where is Joshua?"
+{183592}{183647}They're even cursing.|They're really mad!
+{183663}{183750}But don't worry, no one will find you.|I'll make sure of that.
+{183766}{183826}I have to go. I'll be back.
+{183862}{183903}Listen Joshua...
+{183908}{183963}...if I'm late getting back...
+{183967}{184053}...please don't you move,|all right?
+{184057}{184128}Don't come out.|You're not to come out...
+{184130}{184197}Listen to me:|you're not to come out...
+{184198}{184245}until it's completely quiet...
+{184248}{184312}...with no one's around,|you must stay in the box!
+{184318}{184373}Do you understand?|Repeat it for me!
+{184382}{184481}I won't come out of here|until no one is around.
+{184503}{184566}Bravo, Mr.Stubborn.
+{184634}{184687}Ciao! Ciao Joshua, bye!
+{185414}{185459}Get away from there!
+{185471}{185536}Find another grate!|Leave that one alone.
+{185546}{185611}Go away, dog!|Find another grate.
+{185664}{185783}Find another grate... find another |grate... find another grate...
+{185811}{185967}Leave... leave... leave... leave...|leave... leave...
+{186027}{186084}Bravo, Ferruccio.
+{186089}{186152}It works great.
+{186802}{186864}Dora? Dora?
+{186870}{186920}Is there anyone|named Dora here?
+{186927}{186977}Dora? Dora?
+{188101}{188201}Dora? Dora, are you in here?|It's Guido.
+{188228}{188340}I know someone is still hiding in here.|Is somebody named Dora here?
+{188340}{188378}No.
+{188620}{188726}Is there somebody named Dora here?|She's Italian. She's my wife.
+{188728}{188790}Yes, there's someone named Dora here.
+{188799}{188881}Dora! It's Guido, Dora!
+{188897}{189010}- I am Dora.|- No, that's not her! Is there another Dora?
+{189014}{189096}As soon as you get out of here,|jump out of the truck!
+{189097}{189147}Get off! Jump out!
+{198683}{198772}It's true!
+{199036}{199079}Hi boy!
+{199168}{199293}You all alone?|You're not afraid, are you?
+{199312}{199451}Don't you stand there, come on up here!|We'll give you a lift, come on!
+{199464}{199521}Come on, get up here!
+{199713}{199838}Come on, here we go!
+{201130}{201280}- Mamma!|- Stop!
+{201335}{201395}Mamma!
+{201556}{201609}{Y:i}This is my story.
+{201615}{201645}Mamma!
+{201658}{201734}{Y:i}This is the sacrifice my father made.
+{201736}{201805}Joshua! Joshua!
+{201804}{201875}{Y:i}This was his gift to me.
+{201898}{202028}- We won!|- Yes, we won! It's true!
+{202030}{202125}We got a thousand points |and we won the game!
+{202143}{202248}Daddy and me came in first |and now we won the real tank.
+{202260}{202366}We won! We won!

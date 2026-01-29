@@ -1,0 +1,2517 @@
+1
+00:00:54,440 --> 00:00:56,954  X1:167 X2:551 Y1:482 Y2:509
+Gentlemen, cock your pistols.
+
+2
+00:01:02,360 --> 00:01:07,115  X1:127 X2:590 Y1:448 Y2:509
+<i>Barry's father had been bred,</i>
+<i>like many sons of genteel families...</i>
+
+3
+00:01:07,800 --> 00:01:09,677  X1:166 X2:553 Y1:482 Y2:509
+<i>... to the profession of the law.</i>
+
+4
+00:01:09,960 --> 00:01:13,748  X1:124 X2:595 Y1:448 Y2:509
+<i>There is no doubt he would've made</i>
+<i>an eminent figure in his profession...</i>
+
+5
+00:01:14,360 --> 00:01:16,510  X1:135 X2:584 Y1:482 Y2:504
+<i>... had he not been killed in a duel...</i>
+
+6
+00:01:17,280 --> 00:01:19,794  X1:150 X2:570 Y1:448 Y2:504
+<i>... which arose over the purchase</i>
+<i>of some horses.</i>
+
+7
+00:01:34,240 --> 00:01:37,232  X1:183 X2:535 Y1:448 Y2:504
+<i>Barry's mother,</i>
+<i>after her husband's death...</i>
+
+8
+00:01:37,800 --> 00:01:40,314  X1:225 X2:496 Y1:448 Y2:509
+<i>... lived in such a way</i>
+<i>as to defy slander.</i>
+
+9
+00:01:41,960 --> 00:01:45,430  X1:126 X2:595 Y1:448 Y2:509
+<i>Many a man who had been charmed</i>
+<i>by the spinster...</i>
+
+10
+00:01:45,800 --> 00:01:47,677  X1:135 X2:583 Y1:482 Y2:504
+<i>... renewed his offers to the widow.</i>
+
+11
+00:01:49,160 --> 00:01:51,674  X1:173 X2:548 Y1:448 Y2:509
+<i>But she refused all proposals</i>
+<i>of marriage...</i>
+
+12
+00:01:52,400 --> 00:01:55,198  X1:197 X2:526 Y1:448 Y2:509
+<i>... declaring that she lived</i>
+<i>only for her son...</i>
+
+13
+00:01:55,840 --> 00:01:58,070  X1:099 X2:619 Y1:482 Y2:509
+<i>... and the memory of her departed saint.</i>
+
+14
+00:02:47,960 --> 00:02:52,750  X1:191 X2:530 Y1:448 Y2:504
+<i>First love! What a change</i>
+<i>it makes in a lad.</i>
+
+15
+00:02:54,080 --> 00:02:57,231  X1:164 X2:559 Y1:448 Y2:504
+<i>What a magnificent secret it is</i>
+<i>he carries with him!</i>
+
+16
+00:02:59,480 --> 00:03:03,075  X1:164 X2:559 Y1:448 Y2:504
+<i>The tender passion gushes out</i>
+<i>of a man's heart.</i>
+
+17
+00:03:04,240 --> 00:03:06,754  X1:196 X2:523 Y1:482 Y2:509
+<i>He loves as a bird sings...</i>
+
+18
+00:03:07,280 --> 00:03:09,874  X1:164 X2:554 Y1:482 Y2:504
+<i>... or a rose blows from nature.</i>
+
+19
+00:03:12,360 --> 00:03:13,395  X1:299 X2:419 Y1:482 Y2:509
+Killarney.
+
+20
+00:03:16,000 --> 00:03:18,195  X1:216 X2:503 Y1:482 Y2:507
+Now, what shall it be?
+
+21
+00:03:22,200 --> 00:03:24,077  X1:163 X2:555 Y1:482 Y2:504
+Turn around and face the wall.
+
+22
+00:03:33,720 --> 00:03:36,359  X1:122 X2:599 Y1:482 Y2:509
+<i>The object of Barry's attention, and...</i>
+
+23
+00:03:36,600 --> 00:03:38,591  X1:141 X2:577 Y1:482 Y2:509
+<i>... the cause of his early troubles...</i>
+
+24
+00:03:38,680 --> 00:03:41,990  X1:225 X2:494 Y1:448 Y2:509
+<i>... was his cousin,</i>
+<i>Nora Brady by name.</i>
+
+25
+00:03:53,640 --> 00:03:57,599  X1:170 X2:549 Y1:448 Y2:509
+I have hidden my neck ribbon
+somewhere on my person.
+
+26
+00:03:59,320 --> 00:04:01,356  X1:171 X2:546 Y1:482 Y2:509
+If you find it, you can have it.
+
+27
+00:04:02,480 --> 00:04:04,630  X1:124 X2:592 Y1:482 Y2:509
+You are free to look anywhere for it.
+
+28
+00:04:05,400 --> 00:04:08,073  X1:212 X2:505 Y1:448 Y2:509
+I will think little of you
+if you do not find it.
+
+29
+00:04:34,680 --> 00:04:35,954  X1:261 X2:456 Y1:482 Y2:504
+I cannot find it.
+
+30
+00:04:38,480 --> 00:04:40,232  X1:173 X2:544 Y1:482 Y2:509
+You haven't looked properly.
+
+31
+00:04:53,680 --> 00:04:54,954  X1:261 X2:456 Y1:482 Y2:504
+I cannot find it.
+
+32
+00:05:01,240 --> 00:05:02,673  X1:240 X2:477 Y1:482 Y2:509
+I'll give you a hint.
+
+33
+00:05:21,520 --> 00:05:23,238  X1:253 X2:464 Y1:482 Y2:504
+I feel the ribbon.
+
+34
+00:05:28,280 --> 00:05:29,679  X1:205 X2:513 Y1:482 Y2:509
+Why are you trembling?
+
+35
+00:05:35,080 --> 00:05:37,310  X1:120 X2:597 Y1:482 Y2:509
+At the pleasure of finding the ribbon.
+
+36
+00:05:44,200 --> 00:05:45,110  X1:332 X2:387 Y1:482 Y2:504
+Liar.
+
+37
+00:06:48,320 --> 00:06:52,598  X1:124 X2:594 Y1:448 Y2:509
+<i>About this time the United Kingdom</i>
+<i>was greatly excited...</i>
+
+38
+00:06:53,040 --> 00:06:54,712  X1:252 X2:466 Y1:482 Y2:509
+<i>... by the threat...</i>
+
+39
+00:06:54,880 --> 00:06:56,791  X1:215 X2:504 Y1:482 Y2:504
+<i>... of a French invasion.</i>
+
+40
+00:06:58,000 --> 00:07:00,309  X1:104 X2:617 Y1:482 Y2:509
+<i>The noblemen and people of condition...</i>
+
+41
+00:07:00,400 --> 00:07:02,436  X1:181 X2:538 Y1:482 Y2:509
+<i>... loyally raised regiments...</i>
+
+42
+00:07:02,640 --> 00:07:05,108  X1:206 X2:512 Y1:482 Y2:504
+<i>... to resist the invaders.</i>
+
+43
+00:07:07,040 --> 00:07:10,999  X1:108 X2:615 Y1:448 Y2:509
+<i>Their scarlet coats and swaggering airs</i>
+<i>filled Barry with envy.</i>
+
+44
+00:07:26,720 --> 00:07:28,756  X1:120 X2:599 Y1:482 Y2:509
+<i>Brady Town sent a company to join...</i>
+
+45
+00:07:28,840 --> 00:07:32,753  X1:123 X2:595 Y1:448 Y2:509
+<i>... the Kilwangen Regiment</i>
+<i>of which John Quin was the Captain.</i>
+
+46
+00:07:35,800 --> 00:07:38,314  X1:178 X2:545 Y1:448 Y2:504
+<i>The whole country was alive</i>
+<i>with war's alarums...</i>
+
+47
+00:07:39,320 --> 00:07:42,357  X1:211 X2:511 Y1:448 Y2:509
+<i>... the kingdoms ringing</i>
+<i>with military music.</i>
+
+48
+00:09:19,400 --> 00:09:21,755  X1:163 X2:555 Y1:482 Y2:507
+Redmond, what is the matter?
+
+49
+00:09:26,480 --> 00:09:29,916  X1:167 X2:550 Y1:448 Y2:509
+Were you obliged to dance
+five times with Captain Quin?
+
+50
+00:09:31,000 --> 00:09:33,355  X1:141 X2:576 Y1:482 Y2:509
+I don't care a fig for Captain Quin.
+
+51
+00:09:34,800 --> 00:09:37,758  X1:147 X2:571 Y1:448 Y2:509
+He dances prettily,
+and is a pleasant rattle of a man.
+
+52
+00:09:38,000 --> 00:09:40,036  X1:150 X2:569 Y1:482 Y2:509
+He looks well in his regimentals.
+
+53
+00:09:40,240 --> 00:09:42,708  X1:205 X2:514 Y1:448 Y2:504
+He asked me to dance.
+How could I refuse him?
+
+54
+00:09:42,960 --> 00:09:44,359  X1:230 X2:488 Y1:482 Y2:509
+But you refused me.
+
+55
+00:09:44,640 --> 00:09:46,517  X1:168 X2:549 Y1:482 Y2:509
+I can dance with you any day.
+
+56
+00:09:47,480 --> 00:09:51,314  X1:092 X2:627 Y1:448 Y2:509
+To dance with my cousin looks as though
+I could find no other partner.
+
+57
+00:09:52,640 --> 00:09:55,791  X1:156 X2:562 Y1:482 Y2:509
+Besides, Captain Quin is a man.
+
+58
+00:09:56,880 --> 00:09:59,519  X1:150 X2:567 Y1:482 Y2:509
+You're only a boy and penniless.
+
+59
+00:10:00,440 --> 00:10:03,955  X1:114 X2:603 Y1:448 Y2:509
+If I meet him again,
+you will find out who is the best man.
+
+60
+00:10:04,320 --> 00:10:06,675  X1:171 X2:547 Y1:482 Y2:509
+I'll fight him Captain as he is.
+
+61
+00:10:06,920 --> 00:10:08,433  X1:226 X2:490 Y1:482 Y2:509
+Oh, don't be so silly!
+
+62
+00:10:08,560 --> 00:10:09,788  X1:298 X2:419 Y1:482 Y2:504
+I mean it.
+
+63
+00:10:10,320 --> 00:10:13,437  X1:188 X2:531 Y1:448 Y2:504
+But Captain Quin is known
+as a valiant soldier.
+
+64
+00:10:14,160 --> 00:10:16,799  X1:210 X2:507 Y1:448 Y2:509
+It is mighty well of you
+to fight yokels...
+
+65
+00:10:17,040 --> 00:10:19,679  X1:177 X2:543 Y1:448 Y2:504
+...but to fight an Englishman
+is a different matter.
+
+66
+00:10:21,120 --> 00:10:23,031  X1:135 X2:582 Y1:482 Y2:509
+You best have him take you home.
+
+67
+00:10:23,840 --> 00:10:24,875  X1:293 X2:423 Y1:482 Y2:504
+Redmond!
+
+68
+00:10:51,000 --> 00:10:53,514  X1:105 X2:614 Y1:482 Y2:509
+<i>Barry resolved never to see Nora again.</i>
+
+69
+00:10:54,680 --> 00:10:58,389  X1:130 X2:588 Y1:448 Y2:509
+<i>But such resolutions,</i>
+<i>steadfastly held for a whole week...</i>
+
+70
+00:10:59,200 --> 00:11:01,714  X1:171 X2:546 Y1:448 Y2:509
+<i>... are abandoned</i>
+<i>in a few moments of despair.</i>
+
+71
+00:11:05,360 --> 00:11:09,751  X1:179 X2:540 Y1:448 Y2:504
+No, Nora, no, except for you
+and four others...
+
+72
+00:11:10,080 --> 00:11:13,550  X1:115 X2:604 Y1:482 Y2:509
+...I vow before all the gods my heart...
+
+73
+00:11:14,400 --> 00:11:16,391  X1:162 X2:556 Y1:482 Y2:504
+...has never felt the soft flame.
+
+74
+00:11:17,520 --> 00:11:21,115  X1:162 X2:554 Y1:482 Y2:509
+Ah, you men, you men, John...
+
+75
+00:11:22,080 --> 00:11:24,275  X1:137 X2:582 Y1:482 Y2:509
+...your passion's not equal to ours.
+
+76
+00:11:25,600 --> 00:11:27,989  X1:132 X2:586 Y1:482 Y2:509
+We are like some plant I've read of.
+
+77
+00:11:29,000 --> 00:11:31,833  X1:097 X2:620 Y1:482 Y2:504
+We bear but one flower and then we die.
+
+78
+00:11:33,160 --> 00:11:35,674  X1:191 X2:525 Y1:482 Y2:509
+You, you, you mean you...
+
+79
+00:11:35,880 --> 00:11:38,394  X1:112 X2:606 Y1:482 Y2:504
+...never felt an inclination for another?
+
+80
+00:11:38,480 --> 00:11:42,075  X1:139 X2:580 Y1:448 Y2:509
+Never, my John.
+How can you ask such a question?
+
+81
+00:11:42,560 --> 00:11:43,959  X1:232 X2:483 Y1:482 Y2:509
+Oh, darling Norelia!
+
+82
+00:11:46,240 --> 00:11:49,755  X1:117 X2:604 Y1:448 Y2:504
+<i>Nora was chaperoned by her brothers</i>
+<i>Mick and Ulick...</i>
+
+83
+00:11:50,880 --> 00:11:53,110  X1:114 X2:605 Y1:482 Y2:504
+<i>... whose interests would be affected...</i>
+
+84
+00:11:53,280 --> 00:11:56,431  X1:175 X2:545 Y1:448 Y2:504
+<i>... by the favourable outcome</i>
+<i>of her affair with Quin.</i>
+
+85
+00:12:08,760 --> 00:12:10,796  X1:157 X2:560 Y1:482 Y2:509
+Redmond, how nice to see you.
+
+86
+00:12:15,320 --> 00:12:16,275  X1:293 X2:423 Y1:482 Y2:504
+Redmond!
+
+87
+00:12:17,800 --> 00:12:19,518  X1:168 X2:551 Y1:482 Y2:509
+How could you do this to me?
+
+88
+00:12:20,240 --> 00:12:22,071  X1:167 X2:550 Y1:482 Y2:507
+Redmond, what's the matter?
+
+89
+00:12:22,200 --> 00:12:23,519  X1:220 X2:497 Y1:482 Y2:509
+What are you saying?
+
+90
+00:12:26,040 --> 00:12:29,715  X1:145 X2:573 Y1:448 Y2:509
+I think this might be the moment
+to return something to you.
+
+91
+00:12:33,880 --> 00:12:35,279  X1:220 X2:498 Y1:482 Y2:509
+Thank you, Redmond.
+
+92
+00:12:36,040 --> 00:12:37,871  X1:202 X2:516 Y1:482 Y2:509
+I must have forgotten it.
+
+93
+00:12:39,080 --> 00:12:40,115  X1:275 X2:441 Y1:482 Y2:509
+Yes, you did.
+
+94
+00:12:44,760 --> 00:12:48,275  X1:167 X2:552 Y1:448 Y2:509
+Captain Quin, may I introduce
+my cousin, Redmond Barry.
+
+95
+00:12:48,600 --> 00:12:50,511  X1:166 X2:551 Y1:482 Y2:509
+Miss Brady, it would appear...
+
+96
+00:12:50,640 --> 00:12:53,108  X1:184 X2:535 Y1:448 Y2:509
+...you both have something
+private to discuss.
+
+97
+00:12:53,480 --> 00:12:55,675  X1:122 X2:596 Y1:482 Y2:504
+It would be best for me to withdraw.
+
+98
+00:12:56,120 --> 00:12:59,112  X1:126 X2:592 Y1:448 Y2:509
+Captain Quin, I have nothing private
+to discuss with my cousin.
+
+99
+00:12:59,880 --> 00:13:02,997  X1:153 X2:566 Y1:448 Y2:509
+Miss Brady, it appears you have
+a great deal to discuss.
+
+100
+00:13:03,960 --> 00:13:07,509  X1:104 X2:615 Y1:448 Y2:509
+Captain Quin, he don't signify any more
+than my parrot or lapdog.
+
+101
+00:13:08,360 --> 00:13:09,429  X1:311 X2:405 Y1:482 Y2:504
+Indeed!
+
+102
+00:13:09,520 --> 00:13:11,476  X1:158 X2:558 Y1:482 Y2:509
+Are you in the habit of giving...
+
+103
+00:13:11,800 --> 00:13:15,270  X1:136 X2:584 Y1:448 Y2:509
+...intimate articles of your clothing
+to your parrot or lapdog?
+
+104
+00:13:15,960 --> 00:13:18,633  X1:181 X2:538 Y1:448 Y2:509
+Mayn't I give a bit of ribbon
+to my own cousin?
+
+105
+00:13:19,400 --> 00:13:20,833  X1:212 X2:504 Y1:482 Y2:507
+You're welcome, miss.
+
+106
+00:13:21,560 --> 00:13:23,198  X1:186 X2:531 Y1:482 Y2:509
+As many yards as you like.
+
+107
+00:13:25,040 --> 00:13:28,794  X1:088 X2:631 Y1:448 Y2:509
+When ladies make presents to gentlemen,
+it's time for other gentlemen to retire.
+
+108
+00:13:28,880 --> 00:13:30,871  X1:181 X2:536 Y1:482 Y2:509
+I wish you both a good day.
+
+109
+00:13:31,080 --> 00:13:32,069  X1:289 X2:425 Y1:482 Y2:504
+Jack Quin!
+
+110
+00:13:32,760 --> 00:13:34,079  X1:235 X2:483 Y1:482 Y2:504
+What's the matter?
+
+111
+00:13:34,200 --> 00:13:35,758  X1:263 X2:455 Y1:482 Y2:509
+I'll tell you, sir.
+
+112
+00:13:35,880 --> 00:13:38,952  X1:165 X2:553 Y1:448 Y2:509
+I've had enough of Miss Brady
+and your Irish ways.
+
+113
+00:13:39,680 --> 00:13:40,715  X1:290 X2:428 Y1:482 Y2:504
+What is it?
+
+114
+00:13:40,840 --> 00:13:44,389  X1:142 X2:577 Y1:448 Y2:509
+We'll accustom you to Irish ways,
+or we'll adopt English ones.
+
+115
+00:13:44,560 --> 00:13:47,597  X1:170 X2:547 Y1:448 Y2:504
+It is not the English way
+for ladies to have two lovers.
+
+116
+00:13:48,160 --> 00:13:50,993  X1:154 X2:564 Y1:448 Y2:509
+And so, I'll thank you to pay me
+the sum you owe me.
+
+117
+00:13:51,320 --> 00:13:54,118  X1:215 X2:502 Y1:448 Y2:509
+And I resign all claims
+to this young lady.
+
+118
+00:13:54,520 --> 00:13:56,909  X1:194 X2:524 Y1:448 Y2:507
+If she fancies schoolboys,
+let her take 'em, sir.
+
+119
+00:13:57,000 --> 00:13:58,228  X1:268 X2:447 Y1:482 Y2:509
+You're joking!
+
+120
+00:13:58,920 --> 00:14:00,638  X1:191 X2:526 Y1:482 Y2:504
+I never was more earnest.
+
+121
+00:14:02,640 --> 00:14:03,868  X1:286 X2:430 Y1:482 Y2:507
+John, wait.
+
+122
+00:14:09,520 --> 00:14:11,112  X1:263 X2:452 Y1:482 Y2:509
+Meddling brat!
+
+123
+00:14:11,840 --> 00:14:13,751  X1:151 X2:564 Y1:482 Y2:509
+Your hand is in everybody's pie!
+
+124
+00:14:14,000 --> 00:14:18,516  X1:135 X2:582 Y1:448 Y2:509
+What business have you to quarrel
+with a gentleman of substance?
+
+125
+00:15:11,160 --> 00:15:13,310  X1:160 X2:558 Y1:482 Y2:509
+Redmond, me boy, take a seat.
+
+126
+00:16:23,560 --> 00:16:26,233  X1:126 X2:592 Y1:482 Y2:509
+Mrs. Brady and ladies, if you please.
+
+127
+00:16:28,280 --> 00:16:32,637  X1:190 X2:527 Y1:448 Y2:509
+This sort of toast is drunk
+too seldom in my family...
+
+128
+00:16:32,960 --> 00:16:36,111  X1:159 X2:561 Y1:448 Y2:504
+...and you'll please to receive it
+with all honours.
+
+129
+00:16:36,360 --> 00:16:39,909  X1:119 X2:601 Y1:448 Y2:509
+Here's to Captain and Mrs. John Quin
+and a long life to them.
+
+130
+00:16:46,840 --> 00:16:49,673  X1:162 X2:555 Y1:448 Y2:509
+Kiss her, Jack,
+for faith you've got a treasure.
+
+131
+00:16:51,600 --> 00:16:52,828  X1:261 X2:457 Y1:482 Y2:507
+Come on, Jack.
+
+132
+00:16:54,600 --> 00:16:55,919  X1:250 X2:466 Y1:482 Y2:504
+There's the man!
+
+133
+00:17:04,480 --> 00:17:06,675  X1:159 X2:558 Y1:482 Y2:509
+A long and happy life together.
+
+134
+00:17:07,080 --> 00:17:09,116  X1:159 X2:558 Y1:482 Y2:509
+A long and happy life together.
+
+135
+00:17:09,760 --> 00:17:10,988  X1:289 X2:429 Y1:482 Y2:509
+Thank you.
+
+136
+00:17:15,520 --> 00:17:16,475  X1:293 X2:423 Y1:482 Y2:504
+Redmond!
+
+137
+00:17:27,160 --> 00:17:30,311  X1:209 X2:510 Y1:448 Y2:509
+Here's my toast to you,
+Captain John Quin.
+
+138
+00:17:33,320 --> 00:17:36,790  X1:095 X2:623 Y1:448 Y2:509
+Redmond, how dare you behave like that
+in my house!
+
+139
+00:17:37,480 --> 00:17:39,516  X1:142 X2:575 Y1:482 Y2:509
+Mrs. Brady, take the children out.
+
+140
+00:17:39,640 --> 00:17:42,200  X1:146 X2:572 Y1:482 Y2:509
+My dear fellow, are you all right?
+
+141
+00:17:51,160 --> 00:17:54,357  X1:171 X2:545 Y1:448 Y2:504
+In heaven's name,
+what does all the row mean?
+
+142
+00:17:55,360 --> 00:17:56,554  X1:256 X2:462 Y1:482 Y2:507
+The fact is, sir...
+
+143
+00:17:56,720 --> 00:17:58,597  X1:099 X2:619 Y1:482 Y2:509
+...the young monkey's in love with Nora.
+
+144
+00:17:58,680 --> 00:18:01,672  X1:172 X2:548 Y1:448 Y2:509
+He found her and the Captain
+in the garden today.
+
+145
+00:18:01,760 --> 00:18:03,796  X1:136 X2:582 Y1:482 Y2:509
+Now he's for murdering Jack Quin.
+
+146
+00:18:04,600 --> 00:18:08,070  X1:123 X2:595 Y1:448 Y2:504
+Mr. Brady, I've been insulted grossly
+in this house.
+
+147
+00:18:08,760 --> 00:18:11,320  X1:172 X2:545 Y1:448 Y2:509
+I'm not satisfied
+with these ways of going on.
+
+148
+00:18:11,600 --> 00:18:14,273  X1:208 X2:507 Y1:448 Y2:509
+I'm an Englishman!
+And a man of property!
+
+149
+00:18:15,440 --> 00:18:17,635  X1:141 X2:575 Y1:482 Y2:509
+And this impudent young swine...
+
+150
+00:18:18,080 --> 00:18:19,308  X1:185 X2:531 Y1:482 Y2:509
+...should be horsewhipped!
+
+151
+00:18:19,400 --> 00:18:22,039  X1:163 X2:556 Y1:448 Y2:509
+Mr. Quin can have satisfaction
+any time he pleases...
+
+152
+00:18:22,160 --> 00:18:25,118  X1:158 X2:561 Y1:448 Y2:509
+...by calling on Redmond Barry,
+Esquire of Barryville.
+
+153
+00:18:32,720 --> 00:18:34,199  X1:221 X2:496 Y1:482 Y2:509
+I'll see the boy home.
+
+154
+00:18:42,040 --> 00:18:45,112  X1:109 X2:608 Y1:482 Y2:509
+A pretty day's work, Master Redmond.
+
+155
+00:18:46,280 --> 00:18:48,396  X1:146 X2:573 Y1:448 Y2:509
+Knowing your uncle is distressed
+for money...
+
+156
+00:18:48,480 --> 00:18:52,632  X1:094 X2:623 Y1:448 Y2:509
+...trying to break off a match which
+will bring £1,500 a year into the family...
+
+157
+00:18:53,400 --> 00:18:57,837  X1:102 X2:616 Y1:448 Y2:509
+Quin has promised to pay off the £4,000
+which is bothering your uncle.
+
+158
+00:18:58,880 --> 00:19:00,916  X1:146 X2:572 Y1:482 Y2:509
+He takes a girl without a penny...
+
+159
+00:19:01,040 --> 00:19:05,352  X1:101 X2:616 Y1:448 Y2:509
+...a girl that's flinging herself
+at the head of every man in these parts.
+
+160
+00:19:06,000 --> 00:19:07,433  X1:216 X2:499 Y1:482 Y2:509
+And missing them all!
+
+161
+00:19:08,600 --> 00:19:12,513  X1:131 X2:587 Y1:448 Y2:509
+And you, who ought to be attached
+to your uncle as to your father...
+
+162
+00:19:12,920 --> 00:19:13,909  X1:327 X2:390 Y1:482 Y2:504
+I am.
+
+163
+00:19:14,720 --> 00:19:17,393  X1:183 X2:534 Y1:448 Y2:509
+And this is the return
+you make for his kindness?
+
+164
+00:19:17,680 --> 00:19:20,194  X1:209 X2:507 Y1:448 Y2:509
+Didn't he harbour you
+when your father died?
+
+165
+00:19:21,200 --> 00:19:25,318  X1:122 X2:598 Y1:448 Y2:507
+Hasn't he given you and your mother
+a fine house, rent free?
+
+166
+00:19:25,480 --> 00:19:27,755  X1:121 X2:596 Y1:482 Y2:507
+Mark this, and come what will of it...
+
+167
+00:19:28,720 --> 00:19:31,871  X1:133 X2:586 Y1:448 Y2:509
+...I will fight the man who pretends
+the hand of Nora Brady.
+
+168
+00:19:32,560 --> 00:19:35,950  X1:133 X2:586 Y1:448 Y2:509
+I'll follow him if it's into the church
+and fight him there.
+
+169
+00:19:37,200 --> 00:19:39,555  X1:119 X2:598 Y1:482 Y2:507
+I'll have his blood, or he'll have mine.
+
+170
+00:19:44,320 --> 00:19:45,958  X1:214 X2:503 Y1:482 Y2:509
+Faith, and I believe ye!
+
+171
+00:19:46,880 --> 00:19:49,394  X1:105 X2:612 Y1:482 Y2:509
+I never saw a lad more game in me life.
+
+172
+00:19:50,760 --> 00:19:52,273  X1:206 X2:512 Y1:482 Y2:509
+Give me a kiss, me boy.
+
+173
+00:19:55,520 --> 00:19:57,158  X1:192 X2:525 Y1:482 Y2:504
+You're after me own soul.
+
+174
+00:19:57,800 --> 00:20:02,157  X1:114 X2:604 Y1:448 Y2:504
+As long as I live, you shall never want
+a friend or a second.
+
+175
+00:20:04,440 --> 00:20:07,591  X1:137 X2:581 Y1:448 Y2:509
+Will you take my message to him?
+And arrange a meeting?
+
+176
+00:20:10,320 --> 00:20:13,471  X1:186 X2:532 Y1:482 Y2:507
+Well, if it must be, it must.
+
+177
+00:21:17,720 --> 00:21:21,235  X1:168 X2:551 Y1:448 Y2:509
+Look here, Redmond, me boy,
+this is a silly business.
+
+178
+00:21:22,320 --> 00:21:24,834  X1:093 X2:624 Y1:482 Y2:509
+The girl will marry Quin, mark my words.
+
+179
+00:21:25,920 --> 00:21:28,593  X1:199 X2:519 Y1:448 Y2:509
+And as sure as she does,
+you'll forget her.
+
+180
+00:21:29,440 --> 00:21:33,228  X1:128 X2:589 Y1:448 Y2:509
+You're but a boy and Quin is willing
+to consider you as such.
+
+181
+00:21:34,960 --> 00:21:36,029  X1:280 X2:438 Y1:482 Y2:509
+Right, Quin?
+
+182
+00:21:37,680 --> 00:21:38,590  X1:331 X2:386 Y1:482 Y2:504
+Yes.
+
+183
+00:21:42,160 --> 00:21:44,151  X1:189 X2:529 Y1:482 Y2:509
+Now, Dublin's a fine place.
+
+184
+00:21:45,240 --> 00:21:49,028  X1:156 X2:561 Y1:448 Y2:504
+If you've a mind to ride there
+and see the town for a month...
+
+185
+00:21:49,400 --> 00:21:51,914  X1:126 X2:592 Y1:482 Y2:509
+...here's ten guineas at your service.
+
+186
+00:21:53,880 --> 00:21:55,950  X1:131 X2:587 Y1:482 Y2:509
+Will that satisfy you, Captain Quin?
+
+187
+00:21:57,080 --> 00:22:00,277  X1:160 X2:558 Y1:448 Y2:509
+Yes, if Mr. Barry will apologize
+and go to Dublin...
+
+188
+00:22:00,840 --> 00:22:03,991  X1:152 X2:567 Y1:448 Y2:509
+...I will consider the whole affair
+honourably settled.
+
+189
+00:22:10,320 --> 00:22:11,958  X1:181 X2:537 Y1:482 Y2:509
+Say you're sorry, Redmond.
+
+190
+00:22:13,800 --> 00:22:15,631  X1:205 X2:512 Y1:482 Y2:509
+You can easily say that.
+
+191
+00:22:23,080 --> 00:22:24,274  X1:272 X2:445 Y1:482 Y2:509
+I'm not sorry.
+
+192
+00:22:27,000 --> 00:22:28,592  X1:218 X2:499 Y1:482 Y2:509
+And I'll not apologize.
+
+193
+00:22:31,680 --> 00:22:34,194  X1:109 X2:607 Y1:482 Y2:509
+And I'd as soon go to Dublin as to hell.
+
+194
+00:22:42,240 --> 00:22:45,232  X1:156 X2:561 Y1:482 Y2:509
+Then there's nothing else for it.
+
+195
+00:22:47,480 --> 00:22:48,754  X1:264 X2:453 Y1:482 Y2:509
+God bless you.
+
+196
+00:22:53,320 --> 00:22:54,753  X1:232 X2:486 Y1:482 Y2:509
+This isn't my pistol.
+
+197
+00:22:55,680 --> 00:22:57,591  X1:173 X2:545 Y1:482 Y2:509
+It's all right, it's one of mine.
+
+198
+00:22:58,360 --> 00:23:01,158  X1:159 X2:558 Y1:448 Y2:504
+Yours will serve, if it's needed,
+for the next round.
+
+199
+00:23:04,200 --> 00:23:05,599  X1:222 X2:496 Y1:482 Y2:507
+Good luck, Redmond.
+
+200
+00:23:17,640 --> 00:23:18,868  X1:277 X2:441 Y1:482 Y2:504
+Gentlemen...
+
+201
+00:23:21,960 --> 00:23:23,393  X1:234 X2:484 Y1:482 Y2:509
+...cock your pistols.
+
+202
+00:23:36,640 --> 00:23:37,834  X1:277 X2:441 Y1:482 Y2:504
+Gentlemen...
+
+203
+00:23:40,080 --> 00:23:41,479  X1:240 X2:479 Y1:482 Y2:509
+...aim your pistols.
+
+204
+00:23:55,000 --> 00:23:55,910  X1:330 X2:388 Y1:482 Y2:504
+One.
+
+205
+00:23:58,480 --> 00:23:59,435  X1:328 X2:390 Y1:482 Y2:504
+Two.
+
+206
+00:24:02,000 --> 00:24:03,035  X1:319 X2:399 Y1:482 Y2:504
+Three.
+
+207
+00:24:13,040 --> 00:24:14,155  X1:287 X2:431 Y1:482 Y2:504
+Is he dead?
+
+208
+00:24:18,440 --> 00:24:19,509  X1:285 X2:432 Y1:482 Y2:504
+Quite dead.
+
+209
+00:24:25,360 --> 00:24:28,193  X1:159 X2:561 Y1:448 Y2:509
+This has been a sad day's work
+for our family.
+
+210
+00:24:29,000 --> 00:24:31,195  X1:153 X2:563 Y1:482 Y2:509
+Ye've robbed us of 1,500 a year.
+
+211
+00:24:32,080 --> 00:24:34,548  X1:198 X2:523 Y1:448 Y2:509
+Now you'd better ride off
+before the Police are up.
+
+212
+00:24:34,640 --> 00:24:37,154  X1:194 X2:523 Y1:448 Y2:509
+They'd wind of this
+before we left Kilwangen.
+
+213
+00:24:38,440 --> 00:24:40,795  X1:085 X2:632 Y1:482 Y2:509
+Come on, Redmond, I'll go home with you.
+
+214
+00:25:03,120 --> 00:25:05,588  X1:194 X2:527 Y1:448 Y2:509
+<i>How different Barry's fate</i>
+<i>might have been...</i>
+
+215
+00:25:06,200 --> 00:25:08,475  X1:193 X2:527 Y1:448 Y2:504
+<i>... had he not fallen in love</i>
+<i>with Nora...</i>
+
+216
+00:25:08,840 --> 00:25:11,957  X1:156 X2:565 Y1:448 Y2:509
+<i>... and had he not flung the wine</i>
+<i>in Captain Quin's face.</i>
+
+217
+00:25:12,800 --> 00:25:14,995  X1:111 X2:607 Y1:482 Y2:504
+<i>But he was destined to be a wanderer.</i>
+
+218
+00:25:15,880 --> 00:25:19,634  X1:146 X2:571 Y1:448 Y2:509
+<i>And the battle with Quin set him</i>
+<i>on his travels at an early age...</i>
+
+219
+00:25:20,760 --> 00:25:22,398  X1:207 X2:512 Y1:482 Y2:509
+<i>... as you shall soon see.</i>
+
+220
+00:25:22,640 --> 00:25:25,871  X1:178 X2:541 Y1:448 Y2:509
+The boy must go into hiding
+for a short time, anyway.
+
+221
+00:25:27,520 --> 00:25:29,238  X1:159 X2:560 Y1:482 Y2:509
+Dublin's the best place for him.
+
+222
+00:25:29,320 --> 00:25:31,959  X1:173 X2:545 Y1:448 Y2:504
+He can stay there
+'til matters have blown over.
+
+223
+00:25:32,320 --> 00:25:35,437  X1:176 X2:543 Y1:448 Y2:509
+But the child has never been
+away from home before.
+
+224
+00:25:36,320 --> 00:25:38,356  X1:174 X2:544 Y1:482 Y2:504
+Wouldn't he be as safe here?
+
+225
+00:25:38,560 --> 00:25:41,279  X1:145 X2:573 Y1:482 Y2:507
+I wish that were true, Aunt Belle.
+
+226
+00:25:41,600 --> 00:25:44,797  X1:213 X2:506 Y1:448 Y2:509
+But the Bailiffs may be
+on their way already.
+
+227
+00:25:46,080 --> 00:25:49,117  X1:176 X2:544 Y1:448 Y2:509
+Now, Dublin is five days ride
+away from here.
+
+228
+00:25:49,360 --> 00:25:51,715  X1:092 X2:626 Y1:482 Y2:504
+There's not a soul who'll know him there.
+
+229
+00:25:52,000 --> 00:25:54,878  X1:201 X2:516 Y1:448 Y2:509
+I don't want to harp
+on unpleasant matters...
+
+230
+00:25:55,280 --> 00:25:59,159  X1:126 X2:593 Y1:448 Y2:504
+...but you do know what can happen
+to him if he's taken.
+
+231
+00:26:07,960 --> 00:26:09,279  X1:266 X2:452 Y1:482 Y2:509
+I'll be all right.
+
+232
+00:26:15,760 --> 00:26:17,876  X1:149 X2:568 Y1:482 Y2:509
+I'll be all right in Dublin, Mother.
+
+233
+00:26:48,080 --> 00:26:52,517  X1:125 X2:595 Y1:448 Y2:509
+<i>No lad with liberty for the first time,</i>
+<i>and 20 guineas in his pocket...</i>
+
+234
+00:26:53,000 --> 00:26:54,228  X1:275 X2:444 Y1:482 Y2:509
+<i>... is very sad.</i>
+
+235
+00:26:55,000 --> 00:26:58,072  X1:190 X2:531 Y1:448 Y2:509
+<i>Barry rode towards Dublin</i>
+<i>thinking not so much of...</i>
+
+236
+00:26:58,200 --> 00:27:01,510  X1:176 X2:543 Y1:448 Y2:504
+<i>... the kind mother left alone,</i>
+<i>and the home behind him...</i>
+
+237
+00:27:02,360 --> 00:27:05,511  X1:134 X2:584 Y1:448 Y2:509
+<i>... but of tomorrow</i>
+<i>and all the wonders it would bring.</i>
+
+238
+00:27:18,440 --> 00:27:19,714  X1:249 X2:470 Y1:482 Y2:507
+Excuse me, miss.
+
+239
+00:27:20,120 --> 00:27:22,634  X1:176 X2:543 Y1:448 Y2:504
+Would it be possible to have
+a drink of water?
+
+240
+00:27:28,280 --> 00:27:29,952  X1:181 X2:536 Y1:482 Y2:509
+Good day to you, young sir.
+
+241
+00:27:32,880 --> 00:27:33,869  X1:294 X2:423 Y1:482 Y2:509
+Good day.
+
+242
+00:27:40,440 --> 00:27:42,192  X1:188 X2:529 Y1:482 Y2:509
+Will you join us in a drink?
+
+243
+00:27:45,080 --> 00:27:46,513  X1:266 X2:452 Y1:482 Y2:509
+No, thank you.
+
+244
+00:27:50,040 --> 00:27:51,951  X1:142 X2:575 Y1:482 Y2:509
+Would you like something to eat?
+
+245
+00:27:54,400 --> 00:27:57,198  X1:180 X2:538 Y1:448 Y2:509
+That's very kind of you,
+but I have to be on my way.
+
+246
+00:28:03,520 --> 00:28:04,555  X1:289 X2:429 Y1:482 Y2:509
+Thank you.
+
+247
+00:28:17,040 --> 00:28:17,995  X1:298 X2:419 Y1:482 Y2:509
+Goodbye.
+
+248
+00:29:05,680 --> 00:29:07,033  X1:263 X2:456 Y1:482 Y2:507
+Excuse me, sir.
+
+249
+00:29:09,400 --> 00:29:11,277  X1:156 X2:561 Y1:482 Y2:509
+Good morning again, young sir.
+
+250
+00:29:15,560 --> 00:29:17,391  X1:196 X2:523 Y1:482 Y2:504
+Don't even think about it.
+
+251
+00:29:20,080 --> 00:29:21,798  X1:201 X2:516 Y1:482 Y2:504
+Get down off that horse.
+
+252
+00:29:28,720 --> 00:29:31,075  X1:085 X2:633 Y1:482 Y2:509
+Raise your hands above your head, please.
+
+253
+00:29:32,360 --> 00:29:33,554  X1:264 X2:454 Y1:482 Y2:504
+Come forward.
+
+254
+00:29:38,000 --> 00:29:38,910  X1:325 X2:393 Y1:482 Y2:509
+Stop.
+
+255
+00:29:43,160 --> 00:29:46,311  X1:125 X2:594 Y1:482 Y2:509
+How do you do. I'm Captain Feeney.
+
+256
+00:29:49,520 --> 00:29:50,748  X1:255 X2:461 Y1:482 Y2:509
+Captain Feeney!
+
+257
+00:29:51,000 --> 00:29:53,355  X1:152 X2:565 Y1:482 Y2:509
+Captain Feeney, at your service.
+
+258
+00:29:54,360 --> 00:29:55,759  X1:226 X2:492 Y1:482 Y2:509
+The Captain Feeney?
+
+259
+00:29:56,600 --> 00:29:57,669  X1:284 X2:434 Y1:482 Y2:504
+None other.
+
+260
+00:29:58,280 --> 00:30:00,748  X1:092 X2:626 Y1:482 Y2:509
+May I introduce you to my son... Seamus?
+
+261
+00:30:06,440 --> 00:30:08,829  X1:203 X2:514 Y1:448 Y2:509
+To whom do I have
+the honour of speaking?
+
+262
+00:30:09,680 --> 00:30:11,318  X1:181 X2:536 Y1:482 Y2:509
+My name's Redmond Barry.
+
+263
+00:30:11,440 --> 00:30:13,078  X1:188 X2:531 Y1:482 Y2:509
+How do you do, Mr. Barry?
+
+264
+00:30:13,880 --> 00:30:18,158  X1:079 X2:639 Y1:448 Y2:509
+Now we must get onto the more
+regrettable stage of our brief acquaintance.
+
+265
+00:30:18,360 --> 00:30:22,319  X1:143 X2:575 Y1:448 Y2:509
+Turn around and keep your hands
+high above your head, please.
+
+266
+00:30:55,360 --> 00:30:57,874  X1:193 X2:525 Y1:448 Y2:509
+There must be 20 guineas
+in gold here, Father.
+
+267
+00:30:58,640 --> 00:31:02,918  X1:139 X2:578 Y1:448 Y2:509
+You seem to be a very well set up
+young gentleman, sir.
+
+268
+00:31:04,240 --> 00:31:07,710  X1:123 X2:595 Y1:448 Y2:509
+Captain Feeney, that's all the money
+my mother had in the world.
+
+269
+00:31:07,800 --> 00:31:09,358  X1:241 X2:476 Y1:482 Y2:509
+Mightn't I keep it?
+
+270
+00:31:09,680 --> 00:31:12,035  X1:209 X2:510 Y1:448 Y2:509
+I'm just one step ahead
+of the Law myself.
+
+271
+00:31:12,240 --> 00:31:16,597  X1:084 X2:634 Y1:448 Y2:509
+I killed an English Officer in a duel, and
+I'm going to Dublin until things cool down.
+
+272
+00:31:16,680 --> 00:31:17,749  X1:286 X2:431 Y1:482 Y2:509
+Mr. Barry...
+
+273
+00:31:18,160 --> 00:31:20,993  X1:181 X2:536 Y1:448 Y2:509
+...in my profession
+we hear many such stories.
+
+274
+00:31:21,280 --> 00:31:24,909  X1:089 X2:629 Y1:448 Y2:504
+Yours is the most intriguing and touching
+I've heard in weeks.
+
+275
+00:31:25,320 --> 00:31:28,039  X1:179 X2:539 Y1:448 Y2:509
+Nevertheless,
+I cannot grant your request.
+
+276
+00:31:28,720 --> 00:31:31,029  X1:166 X2:553 Y1:482 Y2:509
+But, I'll tell you what I will do.
+
+277
+00:31:31,400 --> 00:31:35,791  X1:100 X2:617 Y1:448 Y2:509
+I'll allow you to keep those fine boots,
+which normally I would have for myself.
+
+278
+00:31:36,680 --> 00:31:39,319  X1:111 X2:606 Y1:482 Y2:509
+The next town is only five miles away.
+
+279
+00:31:39,760 --> 00:31:42,069  X1:117 X2:599 Y1:482 Y2:509
+And I suggest you now start walking.
+
+280
+00:31:42,160 --> 00:31:44,196  X1:191 X2:527 Y1:482 Y2:509
+Mightn't I keep my horse?
+
+281
+00:31:44,600 --> 00:31:46,192  X1:184 X2:533 Y1:482 Y2:509
+I would like to oblige you...
+
+282
+00:31:46,320 --> 00:31:50,598  X1:142 X2:577 Y1:448 Y2:504
+...but, people like us must be able
+to travel faster than our clients.
+
+283
+00:31:51,040 --> 00:31:52,439  X1:226 X2:491 Y1:482 Y2:509
+Good day, young sir.
+
+284
+00:32:06,200 --> 00:32:08,589  X1:131 X2:587 Y1:448 Y2:509
+You can put down your hands now,
+Mr. Barry.
+
+285
+00:32:38,000 --> 00:32:42,437  X1:117 X2:601 Y1:448 Y2:509
+Gale's Regiment of Foot, commanded
+by Lieutenant General Charles Gale...
+
+286
+00:32:43,120 --> 00:32:47,272  X1:156 X2:566 Y1:448 Y2:509
+...which has distinguished itself
+during the recent troubles...
+
+287
+00:32:47,720 --> 00:32:51,315  X1:162 X2:557 Y1:448 Y2:509
+...wants several men to supply
+the places of those veterans...
+
+288
+00:32:51,400 --> 00:32:55,837  X1:117 X2:603 Y1:448 Y2:509
+...who have deserved to be pensioned
+at one shilling a day.
+
+289
+00:32:56,800 --> 00:32:59,758  X1:204 X2:514 Y1:448 Y2:504
+All clever young fellows
+who are free and able...
+
+290
+00:33:00,040 --> 00:33:04,477  X1:148 X2:571 Y1:448 Y2:509
+...and are ambitious of becoming
+gentlemen by bearing arms...
+
+291
+00:33:04,720 --> 00:33:07,712  X1:177 X2:543 Y1:448 Y2:509
+...are hereby invited to meet
+the Recruiting Officer...
+
+292
+00:33:08,240 --> 00:33:11,357  X1:123 X2:597 Y1:448 Y2:509
+...who promises that they shall meet
+with every encouragement...
+
+293
+00:33:11,440 --> 00:33:14,637  X1:151 X2:568 Y1:448 Y2:504
+...that merit and good behaviour
+can entitle them to.
+
+294
+00:33:15,280 --> 00:33:18,829  X1:148 X2:571 Y1:448 Y2:509
+Those meeting the qualifications
+will immediately receive...
+
+295
+00:33:19,080 --> 00:33:22,277  X1:172 X2:548 Y1:448 Y2:509
+...His Majesty's Royal Bounty
+of one and a half guineas...
+
+296
+00:33:22,600 --> 00:33:25,512  X1:158 X2:561 Y1:448 Y2:504
+...with complete clothing, arms
+and accoutrements.
+
+297
+00:33:26,720 --> 00:33:29,234  X1:118 X2:601 Y1:482 Y2:509
+King George and Old England forever.
+
+298
+00:33:41,800 --> 00:33:43,756  X1:163 X2:555 Y1:482 Y2:509
+<i>For a young man in difficulty...</i>
+
+299
+00:33:44,080 --> 00:33:48,517  X1:087 X2:631 Y1:448 Y2:509
+<i>... who had killed a man in a duel and</i>
+<i>was anxious to find refuge from the Law...</i>
+
+300
+00:33:49,040 --> 00:33:52,077  X1:155 X2:565 Y1:448 Y2:509
+<i>... the chance to earn distinction</i>
+<i>in the European wars...</i>
+
+301
+00:33:52,400 --> 00:33:54,550  X1:134 X2:584 Y1:482 Y2:509
+<i>... seemed a stroke of good fortune.</i>
+
+302
+00:33:55,480 --> 00:33:59,268  X1:102 X2:618 Y1:448 Y2:509
+<i>And King George needed men too much</i>
+<i>to heed from whence they came.</i>
+
+303
+00:34:18,280 --> 00:34:19,998  X1:266 X2:450 Y1:482 Y2:509
+Hey, lad! Lad!
+
+304
+00:34:22,520 --> 00:34:25,353  X1:195 X2:522 Y1:448 Y2:509
+Can I have a new beaker?
+This one is full of grease.
+
+305
+00:34:36,040 --> 00:34:40,192  X1:103 X2:615 Y1:448 Y2:509
+Covered in grease! Give the gentleman
+a towel and a basin of turtle soup.
+
+306
+00:35:13,680 --> 00:35:16,797  X1:201 X2:516 Y1:448 Y2:504
+If you want to vex him,
+ask him about his wife...
+
+307
+00:35:16,880 --> 00:35:18,916  X1:121 X2:597 Y1:482 Y2:507
+...the washerwoman, who beats him.
+
+308
+00:35:19,440 --> 00:35:23,194  X1:207 X2:511 Y1:448 Y2:509
+Mr. Toole, is it a towel
+of your wife's washing?
+
+309
+00:35:23,640 --> 00:35:26,154  X1:170 X2:548 Y1:448 Y2:504
+They say she wipes your face
+often with one.
+
+310
+00:35:27,720 --> 00:35:31,030  X1:144 X2:574 Y1:448 Y2:509
+Ask him why he wouldn't see her
+yesterday when she came here.
+
+311
+00:35:31,360 --> 00:35:35,433  X1:128 X2:588 Y1:448 Y2:509
+Mr. Toole, why did you hide
+when Mrs. Toole came to visit you?
+
+312
+00:35:35,680 --> 00:35:37,671  X1:138 X2:579 Y1:482 Y2:509
+Afraid of getting your ears boxed?
+
+313
+00:35:42,800 --> 00:35:46,236  X1:153 X2:566 Y1:448 Y2:509
+Gentlemen, you may fight it out
+with fists if you choose.
+
+314
+00:35:47,880 --> 00:35:50,394  X1:121 X2:596 Y1:482 Y2:509
+We'll form a square for that purpose.
+
+315
+00:36:01,280 --> 00:36:03,669  X1:140 X2:577 Y1:482 Y2:509
+Gentlemen, step this way, please.
+
+316
+00:36:10,360 --> 00:36:11,475  X1:273 X2:444 Y1:482 Y2:504
+Shake hands.
+
+317
+00:36:12,800 --> 00:36:13,869  X1:273 X2:444 Y1:482 Y2:504
+Shake hands.
+
+318
+00:36:14,840 --> 00:36:16,398  X1:245 X2:472 Y1:482 Y2:509
+Take your stance.
+
+319
+00:36:18,920 --> 00:36:20,990  X1:154 X2:565 Y1:482 Y2:509
+No biting, kicking or scratching.
+
+320
+00:36:21,080 --> 00:36:23,594  X1:149 X2:569 Y1:448 Y2:504
+The last man to remain standing
+is the winner.
+
+321
+00:36:24,120 --> 00:36:27,032  X1:116 X2:600 Y1:482 Y2:509
+Gentlemen, commence fighting, now!
+
+322
+00:38:40,920 --> 00:38:44,071  X1:107 X2:611 Y1:482 Y2:509
+<i>Barry's training continued at the camp.</i>
+
+323
+00:38:44,320 --> 00:38:47,471  X1:129 X2:595 Y1:448 Y2:509
+<i>Within a month he was transformed</i>
+<i>into a proper young soldier.</i>
+
+324
+00:38:50,080 --> 00:38:53,470  X1:201 X2:520 Y1:448 Y2:509
+<i>The Regiment's strength</i>
+<i>was steadily increased...</i>
+
+325
+00:38:53,800 --> 00:38:55,916  X1:149 X2:569 Y1:482 Y2:509
+<i>... by the arrival of other troops...</i>
+
+326
+00:38:56,200 --> 00:38:59,510  X1:145 X2:573 Y1:448 Y2:509
+<i>... in preparation for joining</i>
+<i>their armies fighting in Germany.</i>
+
+327
+00:39:02,160 --> 00:39:03,354  X1:262 X2:456 Y1:482 Y2:504
+<i>One occasion...</i>
+
+328
+00:39:03,760 --> 00:39:07,799  X1:132 X2:588 Y1:448 Y2:504
+<i>... brought the welcome appearance</i>
+<i>of his second in the fatal duel...</i>
+
+329
+00:39:08,680 --> 00:39:09,999  X1:244 X2:475 Y1:482 Y2:509
+<i>... Captain Grogan.</i>
+
+330
+00:39:27,640 --> 00:39:31,076  X1:131 X2:588 Y1:448 Y2:509
+It would have helped if we'd known
+what had become of you.
+
+331
+00:39:32,600 --> 00:39:35,114  X1:190 X2:529 Y1:448 Y2:509
+Didn't you think of writing
+to your mother?
+
+332
+00:39:38,680 --> 00:39:39,749  X1:294 X2:424 Y1:482 Y2:504
+Of course.
+
+333
+00:39:41,720 --> 00:39:44,234  X1:173 X2:546 Y1:448 Y2:509
+But the shame I felt of losing
+her money...
+
+334
+00:39:45,400 --> 00:39:47,470  X1:140 X2:578 Y1:482 Y2:509
+...my father's sword and pistols...
+
+335
+00:39:49,200 --> 00:39:50,918  X1:245 X2:472 Y1:482 Y2:504
+I couldn't tell her.
+
+336
+00:39:52,520 --> 00:39:55,034  X1:113 X2:604 Y1:482 Y2:509
+She wouldn't care about those things.
+
+337
+00:39:55,400 --> 00:39:57,038  X1:193 X2:523 Y1:482 Y2:509
+You are her only concern.
+
+338
+00:39:57,520 --> 00:40:00,637  X1:182 X2:536 Y1:448 Y2:509
+Tonight you must write her
+a proper letter.
+
+339
+00:40:00,880 --> 00:40:03,792  X1:143 X2:574 Y1:482 Y2:509
+Tell her that you're safe and well.
+
+340
+00:40:06,680 --> 00:40:07,590  X1:324 X2:394 Y1:482 Y2:504
+I will.
+
+341
+00:40:15,800 --> 00:40:17,199  X1:234 X2:483 Y1:482 Y2:509
+Is Miss Brady well?
+
+342
+00:40:22,600 --> 00:40:24,955  X1:126 X2:592 Y1:482 Y2:509
+There are only six Miss Bradys now.
+
+343
+00:40:28,280 --> 00:40:30,316  X1:138 X2:581 Y1:482 Y2:509
+Has something happened to Nora?
+
+344
+00:40:32,600 --> 00:40:35,273  X1:099 X2:619 Y1:482 Y2:509
+She took on so about your going away...
+
+345
+00:40:36,520 --> 00:40:39,318  X1:149 X2:573 Y1:448 Y2:504
+...that she had to console herself
+with a husband.
+
+346
+00:40:40,120 --> 00:40:43,112  X1:182 X2:536 Y1:482 Y2:504
+She is now Mrs. John Quin.
+
+347
+00:40:47,000 --> 00:40:48,228  X1:254 X2:464 Y1:482 Y2:504
+Mrs. John Quin?
+
+348
+00:40:49,880 --> 00:40:51,598  X1:163 X2:554 Y1:482 Y2:504
+Was there another John Quin?
+
+349
+00:40:52,400 --> 00:40:53,355  X1:338 X2:380 Y1:482 Y2:504
+No.
+
+350
+00:40:53,480 --> 00:40:56,278  X1:166 X2:552 Y1:448 Y2:504
+The same, me boy.
+He recovered from his wound.
+
+351
+00:40:58,880 --> 00:41:03,317  X1:128 X2:590 Y1:448 Y2:504
+The shot you hit him with could not
+hurt him. It was made of tow.
+
+352
+00:41:05,240 --> 00:41:06,195  X1:325 X2:393 Y1:482 Y2:504
+Tow?
+
+353
+00:41:08,560 --> 00:41:12,269  X1:155 X2:563 Y1:448 Y2:509
+The Bradys wouldn't let you kill
+1,500 a year out of the family.
+
+354
+00:41:14,280 --> 00:41:18,512  X1:137 X2:580 Y1:448 Y2:509
+The plan of the duel was arranged
+in order to get you out of the way.
+
+355
+00:41:19,320 --> 00:41:21,629  X1:183 X2:536 Y1:448 Y2:509
+The cowardly Quin couldn't
+be brought to marry...
+
+356
+00:41:22,320 --> 00:41:23,992  X1:241 X2:478 Y1:482 Y2:509
+...from fear of you.
+
+357
+00:41:24,080 --> 00:41:26,719  X1:120 X2:598 Y1:482 Y2:509
+But hit him you certainly did, me lad.
+
+358
+00:41:27,520 --> 00:41:29,829  X1:151 X2:567 Y1:482 Y2:509
+With a fine thick plugget of tow.
+
+359
+00:41:31,480 --> 00:41:34,392  X1:157 X2:560 Y1:448 Y2:504
+He was so frightened,
+it took him an hour to come to.
+
+360
+00:41:38,280 --> 00:41:39,918  X1:199 X2:518 Y1:482 Y2:509
+Are you in want of cash?
+
+361
+00:41:42,080 --> 00:41:46,232  X1:122 X2:596 Y1:448 Y2:509
+You may draw on me. For I got
+a couple of hundred from your uncle.
+
+362
+00:41:47,240 --> 00:41:49,674  X1:111 X2:607 Y1:482 Y2:509
+While that lasts, you shall never want.
+
+363
+00:41:54,040 --> 00:41:58,318  X1:145 X2:574 Y1:448 Y2:509
+<i>It would require a great historian</i>
+<i>to explain the causes...</i>
+
+364
+00:41:58,800 --> 00:42:01,712  X1:116 X2:602 Y1:482 Y2:509
+<i>... of the Seven Years' War in Europe...</i>
+
+365
+00:42:02,600 --> 00:42:05,273  X1:180 X2:541 Y1:448 Y2:509
+<i>... to which Barry's regiment</i>
+<i>was now on it's way.</i>
+
+366
+00:42:06,800 --> 00:42:10,395  X1:114 X2:605 Y1:448 Y2:509
+<i>Let it suffice to say,</i>
+<i>that England and Prussia were allies...</i>
+
+367
+00:42:10,960 --> 00:42:12,552  X1:216 X2:503 Y1:482 Y2:509
+<i>... and at war against...</i>
+
+368
+00:42:12,760 --> 00:42:15,911  X1:113 X2:606 Y1:482 Y2:507
+<i>... France, Sweden, Russia and Austria.</i>
+
+369
+00:42:29,880 --> 00:42:31,598  X1:177 X2:542 Y1:482 Y2:509
+<i>Barry's first taste of battle...</i>
+
+370
+00:42:31,680 --> 00:42:34,797  X1:168 X2:553 Y1:448 Y2:509
+<i>... was only a skirmish against</i>
+<i>a rearguard of Frenchmen...</i>
+
+371
+00:42:35,360 --> 00:42:37,828  X1:186 X2:536 Y1:448 Y2:504
+<i>... who occupied an orchard</i>
+<i>beside a road...</i>
+
+372
+00:42:38,000 --> 00:42:41,515  X1:122 X2:599 Y1:448 Y2:509
+<i>... down which the English main force</i>
+<i>wished to pass.</i>
+
+373
+00:42:43,080 --> 00:42:45,548  X1:115 X2:609 Y1:448 Y2:509
+<i>Though this encounter is not recorded</i>
+<i>in any history book...</i>
+
+374
+00:42:46,720 --> 00:42:49,473  X1:180 X2:541 Y1:448 Y2:509
+<i>... it was memorable enough</i>
+<i>for those who took part.</i>
+
+375
+00:45:05,440 --> 00:45:08,113  X1:183 X2:536 Y1:448 Y2:509
+I've only a hundred guineas
+left to give you...
+
+376
+00:45:08,800 --> 00:45:11,030  X1:179 X2:539 Y1:482 Y2:504
+...for I lost the rest at cards.
+
+377
+00:45:15,040 --> 00:45:18,077  X1:186 X2:531 Y1:448 Y2:509
+Kiss me, me boy,
+for we'll never meet again.
+
+378
+00:45:49,840 --> 00:45:53,958  X1:140 X2:581 Y1:448 Y2:509
+<i>It is well to dream of glorious war</i>
+<i>in a snug armchair.</i>
+
+379
+00:45:55,200 --> 00:45:58,078  X1:227 X2:494 Y1:448 Y2:504
+<i>It is a different thing</i>
+<i>to see it first hand.</i>
+
+380
+00:45:59,520 --> 00:46:03,798  X1:095 X2:624 Y1:448 Y2:509
+<i>After his friend's death, Barry's thoughts</i>
+<i>turned from military glory...</i>
+
+381
+00:46:05,000 --> 00:46:07,468  X1:128 X2:590 Y1:482 Y2:509
+<i>... to those of escaping the Service...</i>
+
+382
+00:46:07,640 --> 00:46:10,200  X1:126 X2:592 Y1:482 Y2:509
+<i>... to which he was tied for six years.</i>
+
+383
+00:46:23,840 --> 00:46:26,513  X1:105 X2:613 Y1:482 Y2:509
+<i>Gentlemen talk of the Age of Chivalry...</i>
+
+384
+00:46:27,360 --> 00:46:31,319  X1:124 X2:593 Y1:448 Y2:509
+<i>... but remember the ploughmen,</i>
+<i>poachers and pickpockets they lead.</i>
+
+385
+00:46:32,360 --> 00:46:36,512  X1:153 X2:566 Y1:448 Y2:509
+<i>It is with these sad instruments</i>
+<i>great warriors and kings...</i>
+
+386
+00:46:37,120 --> 00:46:39,953  X1:098 X2:625 Y1:448 Y2:504
+<i>... have been doing their murderous work</i>
+<i>in the world.</i>
+
+387
+00:46:49,440 --> 00:46:52,750  X1:181 X2:537 Y1:448 Y2:504
+<i>Barry could not have fallen</i>
+<i>into worse circumstances...</i>
+
+388
+00:46:52,960 --> 00:46:55,269  X1:105 X2:613 Y1:482 Y2:504
+<i>... than those in which he found himself.</i>
+
+389
+00:46:56,080 --> 00:46:59,709  X1:148 X2:575 Y1:448 Y2:509
+<i>But fate did not intend he should</i>
+<i>remain long an English soldier.</i>
+
+390
+00:47:00,520 --> 00:47:02,033  X1:210 X2:507 Y1:482 Y2:504
+<i>An accident occurred...</i>
+
+391
+00:47:02,320 --> 00:47:05,676  X1:129 X2:591 Y1:448 Y2:509
+<i>... which took him out of the Service</i>
+<i>in a rather singular manner.</i>
+
+392
+00:47:33,200 --> 00:47:36,988  X1:137 X2:583 Y1:448 Y2:507
+Freddie, I hope you won't be angry
+with me, but...
+
+393
+00:47:37,760 --> 00:47:41,230  X1:144 X2:572 Y1:448 Y2:509
+...I've got something to tell you
+which you won't be happy about.
+
+394
+00:47:41,440 --> 00:47:42,839  X1:290 X2:428 Y1:482 Y2:504
+What is it?
+
+395
+00:47:43,680 --> 00:47:46,831  X1:201 X2:515 Y1:448 Y2:509
+First, promise me
+you'll keep your temper.
+
+396
+00:47:47,960 --> 00:47:51,839  X1:139 X2:578 Y1:448 Y2:509
+Jonathan, don't be an ass!
+You're making a big mystery of it.
+
+397
+00:47:52,560 --> 00:47:53,993  X1:243 X2:474 Y1:482 Y2:509
+What is going on?
+
+398
+00:47:55,240 --> 00:47:57,117  X1:202 X2:515 Y1:482 Y2:509
+I have to go away again.
+
+399
+00:47:57,880 --> 00:47:59,438  X1:220 X2:498 Y1:482 Y2:504
+For about two weeks.
+
+400
+00:48:00,080 --> 00:48:02,753  X1:176 X2:542 Y1:482 Y2:509
+Oh, God, you're not serious?
+
+401
+00:48:03,640 --> 00:48:06,950  X1:106 X2:612 Y1:482 Y2:509
+I am. There's nothing I can do about it.
+
+402
+00:48:08,120 --> 00:48:09,519  X1:231 X2:486 Y1:482 Y2:504
+Where to this time?
+
+403
+00:48:10,000 --> 00:48:14,152  X1:083 X2:636 Y1:448 Y2:509
+To Bremen, carrying important despatches
+to Prince Henry.
+
+404
+00:48:15,200 --> 00:48:19,239  X1:160 X2:559 Y1:448 Y2:509
+But you promised me last time
+it would be never again.
+
+405
+00:48:19,760 --> 00:48:23,196  X1:165 X2:553 Y1:448 Y2:509
+I know. And I've kept my part
+of the bargain, but...
+
+406
+00:48:23,920 --> 00:48:27,071  X1:129 X2:591 Y1:448 Y2:509
+...Pontersby insists I'm the only one
+who can be entrusted with the trip.
+
+407
+00:48:27,160 --> 00:48:31,438  X1:083 X2:635 Y1:448 Y2:509
+<i>Here was the opportunity to escape from</i>
+<i>the Army for which he had been searching.</i>
+
+408
+00:48:32,960 --> 00:48:37,397  X1:136 X2:583 Y1:448 Y2:509
+<i>It was only a few miles to the area</i>
+<i>occupied by their Prussian allies...</i>
+
+409
+00:48:38,760 --> 00:48:41,194  X1:168 X2:552 Y1:448 Y2:509
+<i>... where this Officer's uniform</i>
+<i>and papers...</i>
+
+410
+00:48:41,280 --> 00:48:43,714  X1:179 X2:543 Y1:448 Y2:509
+<i>... should allow him to travel</i>
+<i>without suspicion...</i>
+
+411
+00:48:44,200 --> 00:48:47,875  X1:154 X2:567 Y1:448 Y2:504
+<i>... and to stay ahead of the news</i>
+<i>of his desertion.</i>
+
+412
+00:48:49,040 --> 00:48:51,395  X1:123 X2:594 Y1:482 Y2:509
+Then, we'll have little time together.
+
+413
+00:48:52,320 --> 00:48:53,719  X1:206 X2:511 Y1:482 Y2:509
+Are you cross with me?
+
+414
+00:48:55,280 --> 00:48:58,909  X1:178 X2:542 Y1:448 Y2:509
+Damn you, I can't stay cross
+with you for long.
+
+415
+00:49:00,960 --> 00:49:02,359  X1:261 X2:456 Y1:482 Y2:507
+Oh, Jonathan...
+
+416
+00:49:03,200 --> 00:49:06,510  X1:184 X2:535 Y1:448 Y2:509
+...at times like this I realize
+how much I care for you...
+
+417
+00:49:06,880 --> 00:49:09,952  X1:161 X2:558 Y1:448 Y2:509
+...and how empty life would be
+without you.
+
+418
+00:49:10,440 --> 00:49:11,555  X1:295 X2:422 Y1:482 Y2:504
+Frederick!
+
+419
+00:49:34,760 --> 00:49:39,072  X1:134 X2:587 Y1:448 Y2:509
+<i>Barry was glad to see the uniforms</i>
+<i>of the Prussian Infantry.</i>
+
+420
+00:49:40,880 --> 00:49:44,714  X1:147 X2:571 Y1:448 Y2:509
+<i>They showed him that he was</i>
+<i>out of English occupied territory.</i>
+
+421
+00:49:51,200 --> 00:49:53,555  X1:104 X2:615 Y1:482 Y2:504
+<i>His intention was to make for Holland...</i>
+
+422
+00:49:53,720 --> 00:49:56,996  X1:144 X2:578 Y1:448 Y2:509
+<i>... almost the only neutral country</i>
+<i>in Europe, in those times...</i>
+
+423
+00:49:57,600 --> 00:49:59,989  X1:123 X2:597 Y1:448 Y2:504
+<i>... and thence to get a passage home,</i>
+<i>somehow.</i>
+
+424
+00:50:01,120 --> 00:50:02,394  X1:239 X2:477 Y1:482 Y2:509
+<i>As he rode away...</i>
+
+425
+00:50:02,880 --> 00:50:05,713  X1:207 X2:516 Y1:448 Y2:509
+<i>... Barry felt he was now</i>
+<i>in his proper sphere.</i>
+
+426
+00:50:06,400 --> 00:50:10,234  X1:126 X2:592 Y1:448 Y2:509
+<i>And determined never again</i>
+<i>to fall from the rank of a gentleman.</i>
+
+427
+00:50:28,680 --> 00:50:29,999  X1:249 X2:470 Y1:482 Y2:507
+<i>Excuse me, miss.</i>
+
+428
+00:50:31,040 --> 00:50:31,995  X1:334 X2:386 Y1:482 Y2:504
+<i>Yes.</i>
+
+429
+00:50:32,600 --> 00:50:33,589  X1:295 X2:423 Y1:482 Y2:509
+<i>Good day.</i>
+
+430
+00:50:34,400 --> 00:50:35,355  X1:295 X2:423 Y1:482 Y2:509
+<i>Good day.</i>
+
+431
+00:50:37,320 --> 00:50:38,833  X1:216 X2:506 Y1:482 Y2:509
+<i>Do you speak English?</i>
+
+432
+00:50:41,400 --> 00:50:43,072  X1:239 X2:478 Y1:482 Y2:509
+I'm speaking little.
+
+433
+00:50:46,680 --> 00:50:50,275  X1:148 X2:569 Y1:482 Y2:509
+I have not eaten all day, no food.
+
+434
+00:50:51,520 --> 00:50:54,671  X1:180 X2:537 Y1:448 Y2:509
+Is there an inn nearby
+where I might have a meal?
+
+435
+00:50:56,720 --> 00:50:58,551  X1:229 X2:489 Y1:482 Y2:504
+No... I don't think so.
+
+436
+00:51:00,600 --> 00:51:04,434  X1:099 X2:619 Y1:482 Y2:509
+There is nothing to eat before Grünberg.
+
+437
+00:51:08,280 --> 00:51:09,759  X1:216 X2:502 Y1:482 Y2:509
+Do you live near here?
+
+438
+00:51:13,040 --> 00:51:14,029  X1:334 X2:386 Y1:482 Y2:504
+<i>Yes.</i>
+
+439
+00:51:17,400 --> 00:51:21,791  X1:205 X2:512 Y1:448 Y2:509
+Would you... feed me?
+I'd be happy to pay you.
+
+440
+00:51:25,880 --> 00:51:27,029  X1:295 X2:422 Y1:482 Y2:504
+I think so.
+
+441
+00:51:51,360 --> 00:51:52,918  X1:246 X2:472 Y1:482 Y2:509
+Is it a boy or girl?
+
+442
+00:51:54,200 --> 00:51:55,155  X1:317 X2:399 Y1:482 Y2:509
+A boy.
+
+443
+00:51:58,200 --> 00:51:59,474  X1:245 X2:472 Y1:482 Y2:504
+What's his name?
+
+444
+00:51:59,680 --> 00:52:00,590  X1:322 X2:396 Y1:482 Y2:504
+Peter.
+
+445
+00:52:02,000 --> 00:52:03,228  X1:266 X2:453 Y1:482 Y2:504
+How old is he?
+
+446
+00:52:04,440 --> 00:52:05,873  X1:245 X2:473 Y1:482 Y2:509
+He's one year old.
+
+447
+00:52:09,520 --> 00:52:11,112  X1:205 X2:513 Y1:482 Y2:504
+Where is Peter's father?
+
+448
+00:52:13,520 --> 00:52:14,873  X1:276 X2:441 Y1:482 Y2:504
+Where he is?
+
+449
+00:52:17,240 --> 00:52:18,150  X1:331 X2:386 Y1:482 Y2:504
+Yes.
+
+450
+00:52:19,600 --> 00:52:20,828  X1:290 X2:428 Y1:482 Y2:504
+In the war.
+
+451
+00:52:25,720 --> 00:52:27,358  X1:176 X2:543 Y1:482 Y2:509
+How long has he been gone?
+
+452
+00:52:30,240 --> 00:52:32,708  X1:186 X2:532 Y1:482 Y2:509
+Sorry... I didn't understand.
+
+453
+00:52:33,760 --> 00:52:34,590  X1:318 X2:399 Y1:482 Y2:504
+What?
+
+454
+00:52:38,320 --> 00:52:39,912  X1:249 X2:469 Y1:482 Y2:509
+Oh! A long time.
+
+455
+00:52:41,560 --> 00:52:43,118  X1:246 X2:472 Y1:482 Y2:509
+Since springtime.
+
+456
+00:52:49,000 --> 00:52:51,195  X1:131 X2:587 Y1:482 Y2:509
+It must be hard for you to be alone.
+
+457
+00:52:55,120 --> 00:52:56,030  X1:331 X2:387 Y1:482 Y2:504
+It is.
+
+458
+00:53:01,720 --> 00:53:04,871  X1:099 X2:619 Y1:482 Y2:509
+It must be dangerous for you in the war.
+
+459
+00:53:09,960 --> 00:53:11,996  X1:127 X2:590 Y1:482 Y2:509
+I'm an Officer and must do my duty.
+
+460
+00:53:22,040 --> 00:53:23,439  X1:221 X2:495 Y1:482 Y2:504
+You are sometimes...
+
+461
+00:53:23,840 --> 00:53:25,068  X1:302 X2:416 Y1:482 Y2:509
+...Ionely?
+
+462
+00:53:27,880 --> 00:53:28,949  X1:282 X2:436 Y1:482 Y2:504
+Sometimes.
+
+463
+00:53:45,800 --> 00:53:48,268  X1:153 X2:564 Y1:482 Y2:509
+What did you say your name is?
+
+464
+00:53:50,440 --> 00:53:51,873  X1:217 X2:501 Y1:482 Y2:504
+Lieutenant Fakenham.
+
+465
+00:53:52,960 --> 00:53:54,359  X1:279 X2:440 Y1:482 Y2:507
+No, I mean...
+
+466
+00:53:55,400 --> 00:53:57,914  X1:114 X2:604 Y1:482 Y2:504
+...what is the name before Fakenham?
+
+467
+00:53:59,720 --> 00:54:00,948  X1:262 X2:458 Y1:482 Y2:509
+<i>My first name?</i>
+
+468
+00:54:02,360 --> 00:54:03,349  X1:294 X2:422 Y1:482 Y2:504
+Jonathan.
+
+469
+00:54:08,520 --> 00:54:09,873  X1:252 X2:466 Y1:482 Y2:509
+Would you like...
+
+470
+00:54:09,960 --> 00:54:11,359  X1:239 X2:479 Y1:482 Y2:509
+...to stay with me?
+
+471
+00:54:12,040 --> 00:54:14,600  X1:162 X2:556 Y1:482 Y2:509
+For a few days, or sometimes?
+
+472
+00:54:18,840 --> 00:54:20,478  X1:201 X2:517 Y1:482 Y2:509
+That would be very nice.
+
+473
+00:54:50,200 --> 00:54:52,236  X1:157 X2:561 Y1:482 Y2:509
+<i>Goodbye, my beautiful Lischen.</i>
+
+474
+00:54:58,880 --> 00:55:01,189  X1:230 X2:488 Y1:482 Y2:509
+<i>Goodbye, Redmond.</i>
+
+475
+00:55:04,320 --> 00:55:05,389  X1:293 X2:425 Y1:482 Y2:509
+<i>I love you.</i>
+
+476
+00:55:05,600 --> 00:55:06,715  X1:293 X2:425 Y1:482 Y2:509
+<i>I love you.</i>
+
+477
+00:55:08,600 --> 00:55:09,999  X1:235 X2:484 Y1:482 Y2:509
+<i>Look after yourself.</i>
+
+478
+00:55:14,440 --> 00:55:15,714  X1:250 X2:468 Y1:482 Y2:509
+<i>God be with you.</i>
+
+479
+00:55:20,720 --> 00:55:24,235  X1:192 X2:527 Y1:448 Y2:504
+<i>A lady who sets her heart</i>
+<i>on a lad in uniform...</i>
+
+480
+00:55:25,120 --> 00:55:27,998  X1:123 X2:597 Y1:448 Y2:509
+<i>... must be prepared to change lovers</i>
+<i>pretty quickly...</i>
+
+481
+00:55:28,160 --> 00:55:30,230  X1:169 X2:549 Y1:482 Y2:504
+<i>... or her life will be a sad one.</i>
+
+482
+00:55:32,160 --> 00:55:35,835  X1:160 X2:562 Y1:448 Y2:509
+<i>This heart of Lischen's was like</i>
+<i>many a neighboring town...</i>
+
+483
+00:55:36,880 --> 00:55:41,317  X1:083 X2:635 Y1:448 Y2:509
+<i>... that had been stormed and occupied</i>
+<i>many times before Barry came to invest it.</i>
+
+484
+00:56:05,720 --> 00:56:08,154  X1:194 X2:525 Y1:482 Y2:509
+<i>During five years of war...</i>
+
+485
+00:56:09,160 --> 00:56:13,438  X1:095 X2:623 Y1:448 Y2:509
+<i>... the illustrious Frederick had</i>
+<i>so exhausted the males of his kingdom...</i>
+
+486
+00:56:13,960 --> 00:56:16,155  X1:127 X2:592 Y1:482 Y2:509
+<i>... that he had to employ recruiters...</i>
+
+487
+00:56:16,560 --> 00:56:19,711  X1:152 X2:567 Y1:448 Y2:509
+<i>... who would commit any crime,</i>
+<i>including kidnapping...</i>
+
+488
+00:56:20,040 --> 00:56:24,318  X1:121 X2:596 Y1:448 Y2:509
+<i>... to keep supplied those brilliant</i>
+<i>regiments of his with cannon fodder.</i>
+
+489
+00:56:55,560 --> 00:56:56,879  X1:242 X2:475 Y1:482 Y2:509
+Good evening, sir.
+
+490
+00:56:58,520 --> 00:57:02,149  X1:097 X2:620 Y1:448 Y2:509
+I'm Captain Potzdorf.
+To whom have I the honour of speaking?
+
+491
+00:57:03,760 --> 00:57:07,389  X1:092 X2:627 Y1:448 Y2:509
+Good evening. I'm Lieutenant Fakenham,
+Gale's Regiment of Foot.
+
+492
+00:57:07,800 --> 00:57:09,199  X1:225 X2:494 Y1:482 Y2:509
+Pleased to meet you.
+
+493
+00:57:10,640 --> 00:57:12,676  X1:152 X2:566 Y1:482 Y2:509
+Can we be of assistance to you?
+
+494
+00:57:13,840 --> 00:57:17,719  X1:083 X2:634 Y1:448 Y2:509
+Thank you, but I am carrying urgent
+despatches and must continue on my way.
+
+495
+00:57:18,760 --> 00:57:20,193  X1:216 X2:501 Y1:482 Y2:509
+And your destination?
+
+496
+00:57:22,120 --> 00:57:23,075  X1:306 X2:412 Y1:482 Y2:504
+Bremen.
+
+497
+00:57:25,320 --> 00:57:28,312  X1:108 X2:609 Y1:482 Y2:509
+Then you're obviously lost, Lieutenant.
+
+498
+00:57:28,600 --> 00:57:30,670  X1:129 X2:590 Y1:482 Y2:509
+Bremen is in the opposite direction.
+
+499
+00:57:30,760 --> 00:57:31,795  X1:269 X2:447 Y1:482 Y2:509
+Are you sure?
+
+500
+00:57:31,880 --> 00:57:32,676  X1:331 X2:386 Y1:482 Y2:504
+Yes.
+
+501
+00:57:34,680 --> 00:57:36,113  X1:216 X2:500 Y1:482 Y2:509
+Wouldn't you know it!
+
+502
+00:57:36,840 --> 00:57:41,436  X1:086 X2:632 Y1:448 Y2:509
+My departure was so hasty that
+my orderly forgot to prepare proper maps.
+
+503
+00:57:42,880 --> 00:57:44,108  X1:274 X2:443 Y1:482 Y2:504
+I understand.
+
+504
+00:57:46,640 --> 00:57:49,074  X1:101 X2:618 Y1:482 Y2:507
+Please, do not be offended, Lieutenant...
+
+505
+00:57:50,120 --> 00:57:52,588  X1:218 X2:502 Y1:448 Y2:509
+...but are you carrying
+your identity papers?
+
+506
+00:57:54,760 --> 00:57:55,988  X1:263 X2:453 Y1:482 Y2:507
+Yes, of course.
+
+507
+00:57:57,640 --> 00:57:58,868  X1:253 X2:464 Y1:482 Y2:509
+May I see them?
+
+508
+00:58:02,040 --> 00:58:03,075  X1:294 X2:424 Y1:482 Y2:504
+Of course.
+
+509
+00:58:08,680 --> 00:58:09,749  X1:289 X2:429 Y1:482 Y2:509
+Thank you.
+
+510
+00:58:23,200 --> 00:58:26,749  X1:125 X2:593 Y1:448 Y2:509
+Thank you, Lieutenant,
+I hope I haven't inconvenienced you.
+
+511
+00:58:27,680 --> 00:58:28,795  X1:296 X2:422 Y1:482 Y2:504
+Not at all.
+
+512
+00:58:31,080 --> 00:58:33,753  X1:210 X2:508 Y1:448 Y2:504
+Now that we are riding
+in the same direction...
+
+513
+00:58:34,640 --> 00:58:38,633  X1:138 X2:582 Y1:448 Y2:509
+...may I offer you a meal and a bed
+for the night...
+
+514
+00:58:39,360 --> 00:58:41,430  X1:128 X2:590 Y1:482 Y2:509
+...and a proper map for the journey?
+
+515
+00:58:43,880 --> 00:58:47,190  X1:183 X2:535 Y1:448 Y2:509
+That's kind of you, Captain.
+I'd be honoured to accept.
+
+516
+00:59:10,280 --> 00:59:12,794  X1:114 X2:605 Y1:482 Y2:509
+<i>Barry was treated with great civility...</i>
+
+517
+00:59:13,600 --> 00:59:16,160  X1:186 X2:534 Y1:448 Y2:509
+<i>... and was asked questions</i>
+<i>about England.</i>
+
+518
+00:59:16,640 --> 00:59:20,952  X1:164 X2:556 Y1:448 Y2:509
+<i>He answered as best he could,</i>
+<i>inventing many stories.</i>
+
+519
+00:59:22,440 --> 00:59:24,317  X1:114 X2:604 Y1:482 Y2:509
+<i>He described the King and Ministers...</i>
+
+520
+00:59:25,240 --> 00:59:28,516  X1:110 X2:612 Y1:448 Y2:504
+<i>... boasted that the British Ambassador</i>
+<i>in Berlin was his uncle...</i>
+
+521
+00:59:28,920 --> 00:59:31,753  X1:182 X2:541 Y1:448 Y2:504
+<i>... and even offered Potzdorf</i>
+<i>a letter of introduction.</i>
+
+522
+00:59:33,400 --> 00:59:36,153  X1:194 X2:528 Y1:448 Y2:504
+<i>His host seemed satisfied</i>
+<i>with these stories.</i>
+
+523
+00:59:36,960 --> 00:59:41,556  X1:126 X2:593 Y1:448 Y2:509
+<i>But, he led Barry on with</i>
+<i>a skillful combination of questions...</i>
+
+524
+00:59:42,360 --> 00:59:43,793  X1:269 X2:449 Y1:482 Y2:509
+<i>... and flattery.</i>
+
+525
+00:59:44,000 --> 00:59:47,151  X1:160 X2:559 Y1:448 Y2:509
+I know so little of your country
+of England...
+
+526
+00:59:48,040 --> 00:59:50,759  X1:146 X2:571 Y1:448 Y2:504
+...except that you are
+the bravest nation in the world...
+
+527
+00:59:50,840 --> 00:59:53,798  X1:183 X2:537 Y1:448 Y2:504
+...and that we are fortunate
+to have such allies.
+
+528
+00:59:55,680 --> 00:59:57,193  X1:209 X2:509 Y1:482 Y2:504
+Lieutenant Fakenham...
+
+529
+00:59:58,080 --> 01:00:01,629  X1:164 X2:555 Y1:448 Y2:509
+...let us drink to the friendship
+of our two great nations.
+
+530
+01:00:03,200 --> 01:00:05,077  X1:195 X2:523 Y1:482 Y2:509
+To our two great nations.
+
+531
+01:00:24,360 --> 01:00:28,148  X1:176 X2:541 Y1:448 Y2:509
+Aren't you lucky,
+going to Bremen tomorrow?
+
+532
+01:00:29,560 --> 01:00:32,233  X1:137 X2:582 Y1:448 Y2:509
+I know one of the loveliest women
+in Europe there.
+
+533
+01:00:34,400 --> 01:00:36,277  X1:158 X2:559 Y1:482 Y2:509
+Would you take a letter to her?
+
+534
+01:00:38,000 --> 01:00:39,069  X1:297 X2:421 Y1:482 Y2:509
+Certainly.
+
+535
+01:00:39,440 --> 01:00:42,671  X1:114 X2:606 Y1:448 Y2:509
+By the way, to whom are you carrying
+your despatches?
+
+536
+01:00:45,840 --> 01:00:47,193  X1:229 X2:488 Y1:482 Y2:504
+General Williamson.
+
+537
+01:00:49,720 --> 01:00:51,119  X1:226 X2:491 Y1:482 Y2:504
+General Williamson?
+
+538
+01:00:53,440 --> 01:00:56,000  X1:171 X2:546 Y1:482 Y2:504
+General Percival Williamson?
+
+539
+01:00:58,240 --> 01:00:59,434  X1:263 X2:453 Y1:482 Y2:507
+Yes, the same.
+
+540
+01:01:11,880 --> 01:01:13,598  X1:201 X2:520 Y1:482 Y2:504
+<i>This man is under arrest.</i>
+
+541
+01:01:17,840 --> 01:01:20,832  X1:119 X2:599 Y1:482 Y2:509
+Under arrest? Captain Potzdorf, sir...
+
+542
+01:01:21,760 --> 01:01:23,478  X1:219 X2:500 Y1:482 Y2:504
+...I'm a British Officer.
+
+543
+01:01:24,080 --> 01:01:26,548  X1:167 X2:549 Y1:482 Y2:509
+You're a liar and an imposter.
+
+544
+01:01:27,800 --> 01:01:29,199  X1:243 X2:473 Y1:482 Y2:504
+You're a deserter.
+
+545
+01:01:30,480 --> 01:01:34,314  X1:106 X2:611 Y1:448 Y2:509
+I suspected you this morning.
+Your lies and folly have confirmed this.
+
+546
+01:01:35,480 --> 01:01:39,439  X1:119 X2:598 Y1:448 Y2:507
+You pretend to carry despatches
+to a General, dead these ten months.
+
+547
+01:01:40,160 --> 01:01:42,230  X1:081 X2:636 Y1:482 Y2:509
+You say the British Ambassador in Berlin...
+
+548
+01:01:42,320 --> 01:01:45,471  X1:121 X2:596 Y1:448 Y2:509
+...is your uncle,
+with the ridiculous name of O'Grady.
+
+549
+01:01:47,440 --> 01:01:50,750  X1:106 X2:613 Y1:448 Y2:509
+Now, will you join and take the bounty,
+or be given up?
+
+550
+01:01:55,320 --> 01:01:56,548  X1:286 X2:432 Y1:482 Y2:504
+I volunteer.
+
+551
+01:02:00,240 --> 01:02:03,869  X1:154 X2:568 Y1:448 Y2:509
+<i>The Prussian Service was worse</i>
+<i>than the English.</i>
+
+552
+01:02:05,040 --> 01:02:08,350  X1:187 X2:536 Y1:448 Y2:509
+<i>The life of a Private Soldier</i>
+<i>was frightful.</i>
+
+553
+01:02:10,640 --> 01:02:14,599  X1:114 X2:605 Y1:448 Y2:509
+<i>Punishment was incessant.</i>
+<i>Every Officer had the right to inflict it.</i>
+
+554
+01:02:17,120 --> 01:02:20,749  X1:127 X2:596 Y1:448 Y2:504
+<i>The gauntlet was a common penalty</i>
+<i>for minor offences.</i>
+
+555
+01:02:21,880 --> 01:02:26,078  X1:130 X2:589 Y1:448 Y2:509
+<i>More serious ones were punishable</i>
+<i>by mutilation or death.</i>
+
+556
+01:02:34,800 --> 01:02:37,792  X1:122 X2:598 Y1:448 Y2:509
+<i>At the close of the Seven Years' War</i>
+<i>the army...</i>
+
+557
+01:02:38,440 --> 01:02:42,718  X1:120 X2:600 Y1:448 Y2:509
+<i>... renowned for its disciplined valour,</i>
+<i>was officered by native Prussians.</i>
+
+558
+01:02:44,280 --> 01:02:46,316  X1:164 X2:555 Y1:482 Y2:509
+<i>But it was mostly composed...</i>
+
+559
+01:02:47,000 --> 01:02:49,514  X1:155 X2:565 Y1:448 Y2:509
+<i>... of men from the lowest levels</i>
+<i>of humanity...</i>
+
+560
+01:02:50,200 --> 01:02:52,350  X1:176 X2:542 Y1:448 Y2:509
+<i>... hired or stolen</i>
+<i>from every nation in Europe.</i>
+
+561
+01:02:55,280 --> 01:02:59,239  X1:193 X2:525 Y1:448 Y2:509
+<i>Thus, Barry fell</i>
+<i>into the worst company...</i>
+
+562
+01:03:00,960 --> 01:03:05,078  X1:100 X2:618 Y1:448 Y2:509
+<i>... and was soon far advanced in</i>
+<i>the science of every kind of misconduct.</i>
+
+563
+01:04:58,840 --> 01:04:59,875  X1:327 X2:391 Y1:482 Y2:509
+<i>Help.</i>
+
+564
+01:05:00,600 --> 01:05:01,999  X1:235 X2:484 Y1:482 Y2:504
+<i>Get me out of here.</i>
+
+565
+01:06:15,800 --> 01:06:20,078  X1:168 X2:557 Y1:448 Y2:509
+<i>The Colonel's speech declared</i>
+<i>the King's satisfaction...</i>
+
+566
+01:06:20,800 --> 01:06:23,792  X1:131 X2:590 Y1:448 Y2:504
+<i>... with the conduct of the Regiment</i>
+<i>at the Battle of Audorf...</i>
+
+567
+01:06:24,160 --> 01:06:28,597  X1:130 X2:592 Y1:448 Y2:509
+<i>... and with Corporal Barry's bravery</i>
+<i>in rescuing Captain Potzdorf...</i>
+
+568
+01:06:29,520 --> 01:06:33,149  X1:135 X2:583 Y1:448 Y2:504
+<i>... which was to be rewarded</i>
+<i>with the sum of two frederick d'or.</i>
